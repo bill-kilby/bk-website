@@ -1,4 +1,4 @@
-name: Deploy static content to Pages
+name: Deploy to GitHub pages
 
 on:
   push:
@@ -27,6 +27,7 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
+          cache-dependency-path: bk-website/package-lock.json
           node-version: lts/*
           cache: 'npm'
       - name: Install dependencies
