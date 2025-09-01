@@ -40,21 +40,14 @@ jobs:
 
       - name: Build
         run: npm run build
-
-  upload:
-    needs: build 
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    steps:
-      - name: Upload artifact
+        
+      - name: Upload 
         uses: actions/upload-pages-artifact@v4
         with:
           path: ./bk-website/dist
 
   deploy:
-    needs: upload 
+    needs: build
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
