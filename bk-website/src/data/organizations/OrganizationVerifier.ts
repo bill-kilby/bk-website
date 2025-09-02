@@ -8,7 +8,9 @@ export class OrganizationVerifier implements DataVerifier<OrganizationSchema>{
 
     validLocation(location: string) : boolean {
         switch (location) {
-            case "England":
+            case "London":
+            case "United Kingdom":
+            case "Philippines":
                 return true;
             default:
                 return false;
@@ -17,6 +19,8 @@ export class OrganizationVerifier implements DataVerifier<OrganizationSchema>{
 
     validOrganizationType(organizationType: string) : boolean {
         switch (organizationType) {
+            case "Sixth Form":
+            case "University":
             case "Company":
                 return true;
             default:
