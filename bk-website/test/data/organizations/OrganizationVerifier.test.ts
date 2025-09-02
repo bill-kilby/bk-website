@@ -6,15 +6,18 @@ import { OrganizationVerifier } from "../../../src/data/organizations/Organizati
 const verifier = new OrganizationVerifier();
 
 const combinations: [string, string][] = [];
-for (const loc in Object.values(OrganizationLocation)){
-    for (const org in Object.values(OrganizationType)){
-        combinations.push([org, loc]);
+for (const loc of Object.values(OrganizationLocation)) {
+    for (const org of Object.values(OrganizationType)) {
+        combinations.push([loc, org]);
     }
 }
 
 test.each(combinations)(
-    "Verify_GivenValidData_ReturnsTrue_ForAllCombinations",
+    "Verify_GivenValidData_ReturnsTrue_ForLocation%s_AndType%s",
     (loc, org) => {
+        console.log(loc);
+        console.log(org);
+
         // Assemble
         let input = new OrganizationSchema("test-company", loc, org);
 
