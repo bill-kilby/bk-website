@@ -21,7 +21,7 @@ test("Read_GivenValidData_ReturnsExpectedObject", async () => {
     mockReadFile.mockResolvedValue('{"name":"TestCompany","location":"England","organizationType":"Company"}');
 
     // Act
-    var result = reader.readData("mockPath")
+    var result = reader.read("mockPath")
 
     // Assert
     expect(result).not.toBeNull();
@@ -37,7 +37,7 @@ test("Read_GivenInvalidData_ThrowsError", async () => {
     mockReadFile.mockResolvedValue('{"name":"TestCompany","location":"InvalidLocation","organizationType":"Company"}');
 
     // Act + Assert
-    await expect(reader.readData("mockPath")).rejects.toThrow();
+    await expect(reader.read("mockPath")).rejects.toThrow();
 });
 
 test("Read_GivenInvalidPath_ThrowsError", async () => {
@@ -47,5 +47,5 @@ test("Read_GivenInvalidPath_ThrowsError", async () => {
     mockReadFile.mockResolvedValue('{"name":"TestCompany","location":"InvalidLocation","organizationType":"Company"}');
 
     // Act + Assert
-    await expect(reader.readData("mockPath")).rejects.toThrow();
+    await expect(reader.read("mockPath")).rejects.toThrow();
 });
