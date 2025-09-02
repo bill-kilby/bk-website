@@ -1,7 +1,7 @@
 export class OrganizationSchema{
-    name: string;
-    location: string;
-    organizationType: string;
+    public name: string;
+    public location: string;
+    public organizationType: string;
 
     constructor(name: string, location: string, organizationType: string){
         this.name = name;
