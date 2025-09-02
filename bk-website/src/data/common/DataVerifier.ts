@@ -1,3 +1,3 @@
 export interface DataVerifier<T>{
-    verify(path: T): boolean
+    verify(value: T): boolean
 }
