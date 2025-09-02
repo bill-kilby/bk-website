@@ -1,3 +1,3 @@
-export interface DataReader<T, U>{
-    verifyData(path: T): U
+export interface DataVerifier<T>{
+    verify(path: T): boolean
 }
