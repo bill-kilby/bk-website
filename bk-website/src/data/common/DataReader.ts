@@ -1,3 +1,3 @@
 export interface DataReader<T>{
-    readData(path: string): T
+    read(path: string): T
 }
