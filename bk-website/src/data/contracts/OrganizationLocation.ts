@@ -1,3 +1,5 @@
 export enum OrganizationLocation{
-    England = "England",
+    London = "London",
+    UnitedKingdom = "United Kingdom",
+    Phillipines = "Phillipines"
 }
