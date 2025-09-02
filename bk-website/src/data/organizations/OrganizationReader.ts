@@ -13,7 +13,7 @@ export class OrganizationReader implements DataReader<Organization>{
         const schema = await this.readJson(path);
         const isValid = this.verifier.verify(schema);
         
-        if (!isValid) throw new Error(`Invalid schema: name=${schema.name}, location=${schema.location}, type=${schema.organizationType}.`);
+        if (!isValid) throw new Error(`Invalid schema: ${JSON.stringify(schema)}.`);
 
         return new Organization(
             schema.name,
