@@ -1,5 +1,5 @@
 export enum OrganizationType{
-    SixthForm,
-    University,
-    Company
+    SixthForm = "Sixth Form",
+    University = "University",
+    Company = "Company",
 }

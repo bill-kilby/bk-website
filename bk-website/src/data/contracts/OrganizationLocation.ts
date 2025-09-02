@@ -1,3 +1,3 @@
 export enum OrganizationLocation{
-    England
+    England = "England",
 }
