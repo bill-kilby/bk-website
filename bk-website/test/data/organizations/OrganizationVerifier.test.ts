@@ -13,7 +13,7 @@ for (const loc of Object.values(OrganizationLocation)) {
 }
 
 test.each(combinations)(
-    "Verify_GivenValidData_ReturnsTrue_ForLocation%s_AndType%s",
+    "Verify_GivenValidData_ReturnsTrue_ForLocation_%s_AndType_%s",
     (loc, org) => {
         // Assemble
         let input = new OrganizationSchema("test-company", loc, org);
