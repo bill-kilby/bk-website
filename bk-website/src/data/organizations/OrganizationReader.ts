@@ -1,4 +1,3 @@
-import { readFile } from "fs/promises"; 
 import { Organization } from "../contracts/Organization.js";
 import { OrganizationVerifier } from "./OrganizationVerifier.js";
 import { OrganizationSchema } from "./schemas/OrganizationSchema.js";
@@ -23,8 +22,9 @@ export class OrganizationReader implements DataReader<Organization>{
     }
 
     private async readJson(path: string): Promise<OrganizationSchema> {
-        const result = await readFile(path, 'utf-8');
-        const schema: OrganizationSchema = JSON.parse(result);
+        const result = await fetch(path);
+        const json = await result.text();
+        const schema: OrganizationSchema = JSON.parse(json);
         return schema;
     }
 }
