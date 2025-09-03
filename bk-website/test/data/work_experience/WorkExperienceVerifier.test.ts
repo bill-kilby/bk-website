@@ -8,13 +8,13 @@ test("Verify_GivenValidData_ReturnsTrue", () => {
     // Assemble
     let verifier = new WorkExperienceVerifier(
         [
-            new Organization("ValidCompany", OrganizationLocation.London, OrganizationType.University)
+            new Organization("ValidOrganization", OrganizationLocation.London, OrganizationType.Company)
         ]
     );
     let input = new WorkExperienceSchema(
         "2025-01-01T00:00:00.000Z",
         "2025-01-01T00:00:00.000Z",
-        "ValidCompany",
+        "ValidOrganization",
         [])
 
     // Act
@@ -24,13 +24,13 @@ test("Verify_GivenValidData_ReturnsTrue", () => {
     expect(result).toBe(true);
 });
 
-test("Verify_GivenProvidedCompany_IsIknown_ReturnsFalse", () => {
+test("Verify_GivenProvidedOrganization_IsUnknown_ReturnsFalse", () => {
     // Assemble
     let verifier = new WorkExperienceVerifier([]);
     let input = new WorkExperienceSchema(
         "2025-01-01T00:00:00.000Z",
         "2025-01-01T00:00:00.000Z",
-        "UnknownCompany",
+        "UnknownOrganization",
         [])
 
     // Act
@@ -41,11 +41,11 @@ test("Verify_GivenProvidedCompany_IsIknown_ReturnsFalse", () => {
 });
 
 const orgTypes = Object.values(OrganizationType);
-const validOrgTypes = [OrganizationType.SixthForm, OrganizationType.University];
+const validOrgTypes = [OrganizationType.Company];
 const invalidOrgTypes = orgTypes.filter(orgType => !validOrgTypes.includes(orgType));
 
 test.each(invalidOrgTypes)(
-    "Verify_GivenProvidedCompany_HasInvalidOrganizationType_ReturnFalse",
+    "Verify_GivenProvidedOrganization_HasInvalidOrganizationType_%s_ReturnFalse",
     (orgType) => {
         // Assemble
         let verifier = new WorkExperienceVerifier(
@@ -53,11 +53,11 @@ test.each(invalidOrgTypes)(
                 new Organization("InvalidOrganization", OrganizationLocation.London, orgType)
             ]
         );
-        
+
         let input = new WorkExperienceSchema(
             "2025-01-01T00:00:00.000Z",
             "2025-01-01T00:00:00.000Z",
-            "UnknownCompany",
+            "InvalidOrganization",
             [])
 
         // Act
