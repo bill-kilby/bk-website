@@ -1,7 +1,7 @@
 import { readFile } from "fs/promises"; 
 import { Organization } from "../contracts/Organization.js";
 import { OrganizationVerifier } from "./OrganizationVerifier.js";
-import { OrganizationSchema } from "./OrganizationSchema.js";
+import { OrganizationSchema } from "./schemas/OrganizationSchema.js";
 import type { DataReader } from "../common/DataReader.js";
 import type { OrganizationLocation } from '../contracts/OrganizationLocation.js';
 import type { OrganizationType } from '../contracts/OrganizationType.js';
