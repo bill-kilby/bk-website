@@ -13,7 +13,7 @@ test("Read_GivenValidData_ReturnsExpectedObject", async () => {
     vi.spyOn(OrganizationVerifier.prototype, 'verify').mockReturnValue(true);
 
     // Act
-    var result = await reader.read(examplar)
+    let result = await reader.read(examplar)
 
     // Assert
     expect(result).not.toBeNull();
