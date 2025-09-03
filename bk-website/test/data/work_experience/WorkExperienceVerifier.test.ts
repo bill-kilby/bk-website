@@ -15,7 +15,8 @@ test("Verify_GivenValidData_ReturnsTrue", () => {
         "2025-01-01T00:00:00.000Z",
         "2025-01-01T00:00:00.000Z",
         "ValidOrganization",
-        [])
+        []
+    );
 
     // Act
     let result = verifier.verify(input);
@@ -31,7 +32,8 @@ test("Verify_GivenProvidedOrganization_IsUnknown_ReturnsFalse", () => {
         "2025-01-01T00:00:00.000Z",
         "2025-01-01T00:00:00.000Z",
         "UnknownOrganization",
-        [])
+        []
+    );
 
     // Act
     let result = verifier.verify(input);
@@ -58,7 +60,8 @@ test.each(invalidOrgTypes)(
             "2025-01-01T00:00:00.000Z",
             "2025-01-01T00:00:00.000Z",
             "InvalidOrganization",
-            [])
+            []
+        );
 
         // Act
         let result = verifier.verify(input);
