@@ -4,28 +4,24 @@ import { OrganizationType } from "../../../src/data/contracts/OrganizationType.j
 import { test, vi } from "vitest";
 import { OrganizationVerifier } from "../../../src/data/organizations/OrganizationVerifier.js";
 
+const response = JSON.stringify({
+    name: "TestCompany",
+    location: "United Kingdom",
+    organizationType: "Company",
+    })
+
 test("Read_GivenValidData_ReturnsExpectedObject", async () => {
     // Assemble
     let reader = new OrganizationReader();
-
+    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
     vi.spyOn(OrganizationVerifier.prototype, 'verify').mockReturnValue(true);
-    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(
-        new Response(
-            JSON.stringify({
-            name: "ValidCompany",
-            location: "United Kingdom",
-            organizationType: "Company",
-            }),
-            { status: 200 }
-        )
-    );
 
     // Act
     let result = await reader.read("mock")
 
     // Assert
     expect(result).not.toBeNull();
-    expect(result.name).toBe("ValidCompany");
+    expect(result.name).toBe("TestCompany");
     expect(result.location).toBe(OrganizationLocation.UnitedKingdom);
     expect(result.organizationType).toBe(OrganizationType.Company);
 
@@ -36,19 +32,8 @@ test("Read_GivenValidData_ReturnsExpectedObject", async () => {
 test("Read_GivenInvalidData_ThrowsError", async () => {
     // Assemble
     let reader = new OrganizationReader();
-    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(
-        new Response(
-            JSON.stringify({
-            name: "ValidCompany",
-            location: "United Kingdom",
-            organizationType: "Company",
-            }),
-            { status: 200 }
-        )
-    );
-
-    const verifier = new OrganizationVerifier();
-    (verifier.verify as any).mockReturnValue(false);
+    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
+    vi.spyOn(OrganizationVerifier.prototype, 'verify').mockReturnValue(false);
 
     // Act + Assert
     await expect(reader.read("mock")).rejects.toThrow();
