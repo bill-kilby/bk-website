@@ -12,8 +12,8 @@ test("Verify_GivenValidData_ReturnsTrue", () => {
         ]
     );
     let input = new WorkExperienceSchema(
-        "2025-01-01T00:00:00.000Z",
-        "2025-01-01T00:00:00.000Z",
+        "2025-01-01",
+        "2025-01-01",
         "ValidOrganization",
         []
     );
@@ -29,9 +29,51 @@ test("Verify_GivenProvidedOrganization_IsUnknown_ReturnsFalse", () => {
     // Assemble
     let verifier = new WorkExperienceVerifier([]);
     let input = new WorkExperienceSchema(
-        "2025-01-01T00:00:00.000Z",
-        "2025-01-01T00:00:00.000Z",
+        "2025-01-01",
+        "2025-01-01",
         "UnknownOrganization",
+        []
+    );
+
+    // Act
+    let result = verifier.verify(input);
+
+    // Assert
+    expect(result).toBe(false);
+});
+
+test("Verify_GivenInvalidFromDate_ReturnsFalse", () => {
+    // Assemble
+    let verifier = new WorkExperienceVerifier(
+        [
+            new Organization("ValidOrganization", OrganizationLocation.London, OrganizationType.Company)
+        ]
+    );
+    let input = new WorkExperienceSchema(
+        "invalid",
+        "2025-01-01",
+        "ValidOrganization",
+        []
+    );
+
+    // Act
+    let result = verifier.verify(input);
+
+    // Assert
+    expect(result).toBe(false);
+});
+
+test("Verify_GivenInvalidToDate_ReturnsFalse", () => {
+    // Assemble
+    let verifier = new WorkExperienceVerifier(
+        [
+            new Organization("ValidOrganization", OrganizationLocation.London, OrganizationType.Company)
+        ]
+    );
+    let input = new WorkExperienceSchema(
+        "2025-01-01",
+        "invalid",
+        "ValidOrganization",
         []
     );
 
@@ -57,8 +99,8 @@ test.each(invalidOrgTypes)(
         );
 
         let input = new WorkExperienceSchema(
-            "2025-01-01T00:00:00.000Z",
-            "2025-01-01T00:00:00.000Z",
+            "2025-01-01",
+            "2025-01-01",
             "InvalidOrganization",
             []
         );
