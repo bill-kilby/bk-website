@@ -89,7 +89,7 @@ test("Verify_GivenInvalidToDate_ReturnsFalse", () => {
 });
 
 const orgTypes = Object.values(OrganizationType);
-const validOrgTypes = [OrganizationType.Company];
+const validOrgTypes = [OrganizationType.SixthForm, OrganizationType.University];
 const invalidOrgTypes = orgTypes.filter(orgType => !validOrgTypes.includes(orgType));
 
 test.each(invalidOrgTypes)(
