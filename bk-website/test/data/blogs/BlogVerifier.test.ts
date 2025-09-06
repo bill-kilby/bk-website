@@ -10,7 +10,7 @@ for (const tag of Object.values(BlogTag)) {
 }
 
 test.each(tags)(
-    "Verify_GivenValidData_ReturnsTrue_ForLocation_%s_AndType_%s",
+    "Verify_GivenValidData_ReturnsTrue_ForTag%s",
     (tag) => {
         // Assemble
         let input = new BlogSchema("TestBlogTitle", [tag], "TestBlogPath");
