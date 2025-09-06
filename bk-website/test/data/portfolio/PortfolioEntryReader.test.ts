@@ -3,9 +3,15 @@ import { PortfolioEntryReader } from "../../../src/data/portfolio/PortfolioEntry
 import { PortfolioEntryVerifier } from "../../../src/data/portfolio/PortfolioEntryVerifier.js";
 
 const response = JSON.stringify({
-    name: "TestCompany",
-    location: "United Kingdom",
-    organizationType: "Company",
+        title: "TestTitle",
+        description: "TestDescription",
+        technologies:[
+            "C#"
+        ],
+        thumbnail: "TestThumbnail",
+        images:[
+            "TestImagePath"
+        ]
     }
 );
 
@@ -30,7 +36,7 @@ test("Read_GivenValidData_ReturnsExpectedObject", async () => {
     
     expect(result.images).not.toBeNull();
     expect(result.images.length).toBe(1);
-    expect(result.images[0]).toBe("TestImageTest");
+    expect(result.images[0]).toBe("TestImagePath");
 
     // Cleanup
     spy.mockClear();
