@@ -20,7 +20,6 @@ test.each(tags)(
         let result = await verifier.verify(input)
 
         // Assert
-        expect(false).toBe(true);
         expect(result).toBe(true);
 
         // Cleanup
