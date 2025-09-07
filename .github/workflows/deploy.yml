@@ -44,7 +44,7 @@ jobs:
         run: npm run test
 
   upload-artifact:
-    needs: test
+    needs: build-and-test
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -76,7 +76,7 @@ jobs:
 
   deploy-to-pages:
     if: github.ref == 'refs/heads/main'
-    needs: build and upload
+    needs: upload-artifact
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
