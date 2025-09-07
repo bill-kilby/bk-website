@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults: *defaults
     steps:
-      <<: *setup-steps
+      <<: *setup
       run: npm run test
 
   build:
@@ -41,7 +41,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults: *defaults
     steps:
-      <<: *setup-steps
+      <<: *setup
       run: npm run build
       uses: actions/upload-pages-artifact@v4
       with:
