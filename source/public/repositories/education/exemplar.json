@@ -1,0 +1,12 @@
+{
+    "fromDate": "2025-01-01",
+    "toDate": "2025-01-01",
+    "school": "ExemplarSchool",
+    "overallGrade": "ExampleOverallGrade",
+    "modules":[
+        {
+            "title": "ExampleModuleTitle",
+            "grade": "ExampleModuleGrade"
+        }
+    ]
+}
