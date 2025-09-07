@@ -37,7 +37,7 @@ test("Read_GivenInvalidData_ThrowsError", async () => {
     // Assemble
     let reader = new BlogReader();
     let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
-    vi.spyOn(BlogVerifier.prototype, 'verify').mockResolvedValue(true);
+    vi.spyOn(BlogVerifier.prototype, 'verify').mockResolvedValue(false);
 
     // Act + Assert
     await expect(reader.read("mock")).rejects.toThrow();
