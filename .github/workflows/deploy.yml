@@ -20,7 +20,8 @@ concurrency:
 jobs:
   setup:
     runs-on: ubuntu-latest
-    steps: &setup
+    steps:
+      - &setup
       - name: Checkout
         uses: actions/checkout@v5
       - name: Set up Node
