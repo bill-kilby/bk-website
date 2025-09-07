@@ -23,9 +23,6 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
-    defaults:
-       run:
-         working-directory: bk-website
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -35,7 +32,7 @@ jobs:
         with:
           node-version: lts/*
           cache: 'npm'
-          cache-dependency-path: ./bk-website/package-lock.json
+          cache-dependency-path: ./package-lock.json
 
       - name: Install dependencies
         run: npm ci
@@ -61,7 +58,7 @@ jobs:
         with:
           node-version: lts/*
           cache: 'npm'
-          cache-dependency-path: ./bk-website/package-lock.json
+          cache-dependency-path: ./package-lock.json
 
       - name: Install dependencies
         run: npm ci
@@ -72,7 +69,7 @@ jobs:
       - name: Upload 
         uses: actions/upload-pages-artifact@v4
         with:
-          path: ./bk-website/dist
+          path: ./dist
 
   deploy-to-pages:
     if: github.ref == 'refs/heads/main'
