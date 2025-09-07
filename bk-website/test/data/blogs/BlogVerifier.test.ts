@@ -11,13 +11,13 @@ for (const tag of Object.values(BlogTag)) {
 
 test.each(tags)(
     "Verify_GivenValidData_ReturnsTrue_ForTag%s",
-    (tag) => {
+    async (tag) => {
         // Assemble
         let input = new BlogSchema("TestBlogTitle", [tag], "TestBlogPath");
         let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response("validMdFile"));
 
         // Act
-        let result = verifier.verify(input)
+        let result = await verifier.verify(input)
 
         // Assert
         expect(result).toBe(true);
@@ -27,13 +27,13 @@ test.each(tags)(
     }
 );
 
-test("Verify_GivenInvalidTag_ReturnsFalse", () => {
+test("Verify_GivenInvalidTag_ReturnsFalse", async () => {
     // Assemble
     let input = new BlogSchema("TestBlogTitle", ["InvalidTag"], "TestBlogPath");
     let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response("validMdFile"));
 
     // Act
-    let result = verifier.verify(input)
+    let result = await verifier.verify(input)
 
     // Assert
     expect(result).toBe(false);
@@ -42,13 +42,13 @@ test("Verify_GivenInvalidTag_ReturnsFalse", () => {
     spy.mockClear();
 });
 
-test("Verify_GivenPathWithNoBlogFile_ReturnsFalse", () => {
+test("Verify_GivenPathWithNoBlogFile_ReturnsFalse", async () => {
     // Assemble
     let input = new BlogSchema("TestBlogTitle", ["InvalidTag"], "TestBlogPath");
     let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response("validMdFile"));
 
     // Act
-    let result = verifier.verify(input)
+    let result = await verifier.verify(input)
 
     // Assert
     expect(result).toBe(false);

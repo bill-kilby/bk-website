@@ -15,7 +15,7 @@ test("Read_GivenValidData_ReturnsExpectedObject", async () => {
     // Assemble
     let reader = new BlogReader();
     let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
-    vi.spyOn(BlogVerifier.prototype, 'verify').mockReturnValue(true);
+    vi.spyOn(BlogVerifier.prototype, 'verify').mockResolvedValue(true);
 
     // Act
     let result = await reader.read("mock")
@@ -37,7 +37,7 @@ test("Read_GivenInvalidData_ThrowsError", async () => {
     // Assemble
     let reader = new BlogReader();
     let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
-    vi.spyOn(BlogVerifier.prototype, 'verify').mockReturnValue(false);
+    vi.spyOn(BlogVerifier.prototype, 'verify').mockResolvedValue(true);
 
     // Act + Assert
     await expect(reader.read("mock")).rejects.toThrow();
