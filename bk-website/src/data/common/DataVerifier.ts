@@ -1,3 +1,3 @@
 export interface DataVerifier<T>{
-    verify(value: T): boolean
+    verify(value: T): boolean | Promise<boolean>
 }
