@@ -31,7 +31,6 @@ setup: &setup
 jobs:
   test:
     runs-on: ubuntu-latest
-    defaults: *defaults
     steps:
       <<: *setup
       run: npm run test
@@ -39,7 +38,6 @@ jobs:
   build:
     needs: test
     runs-on: ubuntu-latest
-    defaults: *defaults
     steps:
       <<: *setup
       run: npm run build
