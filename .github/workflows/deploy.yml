@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  test:
+  build-and-test:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -43,7 +43,7 @@ jobs:
       - name: Test
         run: npm run test
 
-  build and upload:
+  upload-artifact:
     needs: test
     environment:
       name: github-pages
@@ -74,7 +74,7 @@ jobs:
         with:
           path: ./bk-website/dist
 
-  deploy:
+  deploy-to-pages:
     if: github.ref == 'refs/heads/main'
     needs: build and upload
     environment:
