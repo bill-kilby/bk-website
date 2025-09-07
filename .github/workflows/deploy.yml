@@ -3,6 +3,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: ['main']
+  pull_request:
+    branches: ['main']
 
   workflow_dispatch:
 
@@ -16,7 +18,33 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
+  build-and-test:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    defaults:
+       run:
+         working-directory: bk-website
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: 'npm'
+          cache-dependency-path: ./bk-website/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Test
+        run: npm run test
+
+  upload-artifact:
+    needs: build-and-test
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -46,8 +74,9 @@ jobs:
         with:
           path: ./bk-website/dist
 
-  deploy:
-    needs: build
+  deploy-to-pages:
+    if: github.ref == 'refs/heads/main'
+    needs: upload-artifact
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
