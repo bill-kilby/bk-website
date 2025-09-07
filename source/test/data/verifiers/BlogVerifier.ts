@@ -1,6 +1,6 @@
-import type { DataVerifier } from "../common/DataVerifier.js";
-import { BlogTag } from "../contracts/BlogTag.js";
-import type { BlogSchema } from "./schemas/BlogSchema.js";
+import type { BlogSchema } from "../../../src/data/blogs/schemas/BlogSchema.js";
+import { BlogTag } from "../../../src/data/contracts/BlogTag.js";
+import type { DataVerifier } from "./abstractions/DataVerifier.js";
 
 export class BlogVerifier implements DataVerifier<BlogSchema>{
     public async verify(value: BlogSchema): Promise<boolean> {

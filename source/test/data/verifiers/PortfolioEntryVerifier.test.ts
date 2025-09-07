@@ -1,5 +1,5 @@
 import { PortfolioTechnology } from "../../../src/data/contracts/PortfolioTechnology.js";
-import { PortfolioEntryVerifier } from "../../../src/data/portfolio/PortfolioEntryVerifier.js";
+import { PortfolioEntryVerifier } from "./PortfolioEntryVerifier.js";
 import { PortfolioEntrySchema } from "../../../src/data/portfolio/schemas/PortfolioEntrySchema.js";
 
 const verifier = new PortfolioEntryVerifier();

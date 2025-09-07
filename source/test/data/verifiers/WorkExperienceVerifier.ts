@@ -1,7 +1,7 @@
-import type { DataVerifier } from "../common/DataVerifier.js";
-import type { Organization } from "../contracts/Organization.js";
-import { OrganizationType } from "../contracts/OrganizationType.js";
-import type { WorkExperienceSchema } from "./schemas/WorkExperienceSchema.js";
+import type { Organization } from "../../../src/data/contracts/Organization.js";
+import { OrganizationType } from "../../../src/data/contracts/OrganizationType.js";
+import type { WorkExperienceSchema } from "../../../src/data/work_experience/schemas/WorkExperienceSchema.js";
+import type { DataVerifier } from "./abstractions/DataVerifier.js";
 
 export class WorkExperienceVerifier implements DataVerifier<WorkExperienceSchema>{
     private organizations: Organization[];
