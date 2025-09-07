@@ -18,36 +18,49 @@ concurrency:
 
 
 jobs:
-  setup:
+  build:
+    needs: test
     runs-on: ubuntu-latest
     steps:
-      - &setup
       - name: Checkout
         uses: actions/checkout@v5
+
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
           node-version: lts/*
           cache: 'npm'
           cache-dependency-path: ./bk-website/package-lock.json
+
       - name: Install dependencies
         run: npm ci
-      
+
+      - name: Build
+        run: npm run build
+
+      - name: Upload
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./bk-website/dist
+
   test:
     runs-on: ubuntu-latest
     steps:
-      - *setup
-      - run: npm run test
+      - name: Checkout
+        uses: actions/checkout@v5
 
-  build:
-    needs: test
-    runs-on: ubuntu-latest
-    steps:
-      - *setup
-      - run: npm run build
-      - uses: actions/upload-pages-artifact@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
         with:
-          path: ./bk-website/dist
+          node-version: lts/*
+          cache: 'npm'
+          cache-dependency-path: ./bk-website/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Test
+        run: npm run test
 
   deploy:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
@@ -60,6 +73,6 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Deploy
+      - name: Deploy Pages
         id: deployment
         uses: actions/deploy-pages@v4
