@@ -1,21 +1,20 @@
-import { Organization } from "../../../src/data/contracts/Organization.js";
-import { OrganizationLocation } from "../../../src/data/contracts/OrganizationLocation.js";
-import { OrganizationType } from "../../../src/data/contracts/OrganizationType.js";
-import { EducationVerifier } from "./EducationVerifier.js";
-import { EducationSchema } from "../../../src/data/education/schemas/EducationSchema.js";
+import { Organization } from "../../../../src/data/contracts/Organization.js";
+import { OrganizationLocation } from "../../../../src/data/contracts/OrganizationLocation.js";
+import { OrganizationType } from "../../../../src/data/contracts/OrganizationType.js";
+import { WorkExperienceSchema } from "../../../../src/data/work_experience/schemas/WorkExperienceSchema.js";
+import { WorkExperienceVerifier } from "./WorkExperienceVerifier.js";
 
 test("Verify_GivenValidData_ReturnsTrue", () => {
     // Assemble
-    let verifier = new EducationVerifier(
+    let verifier = new WorkExperienceVerifier(
         [
-            new Organization("ValidOrganization", OrganizationLocation.London, OrganizationType.University)
+            new Organization("ValidOrganization", OrganizationLocation.London, OrganizationType.Company)
         ]
     );
-    let input = new EducationSchema(
+    let input = new WorkExperienceSchema(
         "2025-01-01",
         "2025-01-01",
         "ValidOrganization",
-        "ValidGrade",
         []
     );
 
@@ -28,12 +27,11 @@ test("Verify_GivenValidData_ReturnsTrue", () => {
 
 test("Verify_GivenProvidedOrganization_IsUnknown_ReturnsFalse", () => {
     // Assemble
-    let verifier = new EducationVerifier([]);
-    let input = new EducationSchema(
+    let verifier = new WorkExperienceVerifier([]);
+    let input = new WorkExperienceSchema(
         "2025-01-01",
         "2025-01-01",
-        "InvalidOrganization",
-        "InvalidGrade",
+        "UnknownOrganization",
         []
     );
 
@@ -46,16 +44,15 @@ test("Verify_GivenProvidedOrganization_IsUnknown_ReturnsFalse", () => {
 
 test("Verify_GivenInvalidFromDate_ReturnsFalse", () => {
     // Assemble
-    let verifier = new EducationVerifier(
+    let verifier = new WorkExperienceVerifier(
         [
             new Organization("ValidOrganization", OrganizationLocation.London, OrganizationType.Company)
         ]
     );
-    let input = new EducationSchema(
+    let input = new WorkExperienceSchema(
         "invalid",
         "2025-01-01",
         "ValidOrganization",
-        "ValidGrade",
         []
     );
 
@@ -68,16 +65,15 @@ test("Verify_GivenInvalidFromDate_ReturnsFalse", () => {
 
 test("Verify_GivenInvalidToDate_ReturnsFalse", () => {
     // Assemble
-    let verifier = new EducationVerifier(
+    let verifier = new WorkExperienceVerifier(
         [
             new Organization("ValidOrganization", OrganizationLocation.London, OrganizationType.Company)
         ]
     );
-    let input = new EducationSchema(
+    let input = new WorkExperienceSchema(
         "2025-01-01",
         "invalid",
         "ValidOrganization",
-        "ValidGrade",
         []
     );
 
@@ -89,24 +85,23 @@ test("Verify_GivenInvalidToDate_ReturnsFalse", () => {
 });
 
 const orgTypes = Object.values(OrganizationType);
-const validOrgTypes = [OrganizationType.SixthForm, OrganizationType.University];
+const validOrgTypes = [OrganizationType.Company];
 const invalidOrgTypes = orgTypes.filter(orgType => !validOrgTypes.includes(orgType));
 
 test.each(invalidOrgTypes)(
     "Verify_GivenProvidedOrganization_HasInvalidOrganizationType_%s_ReturnFalse",
     (orgType) => {
         // Assemble
-        let verifier = new EducationVerifier(
+        let verifier = new WorkExperienceVerifier(
             [
                 new Organization("InvalidOrganization", OrganizationLocation.London, orgType)
             ]
         );
 
-        let input = new EducationSchema(
+        let input = new WorkExperienceSchema(
             "2025-01-01",
-            "invalid",
+            "2025-01-01",
             "InvalidOrganization",
-            "ValidGrade",
             []
         );
 

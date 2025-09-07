@@ -1,5 +1,5 @@
-import type { OrganizationSchema } from "../../../src/data/organizations/schemas/OrganizationSchema.js";
-import type { DataVerifier } from "./abstractions/DataVerifier.js";
+import type { OrganizationSchema } from "../../../../src/data/organizations/schemas/OrganizationSchema.js";
+import type { DataVerifier } from "../abstractions/DataVerifier.js";
 
 export class OrganizationVerifier implements DataVerifier<OrganizationSchema>{
     public verify(value: OrganizationSchema): boolean {

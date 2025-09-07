@@ -1,7 +1,7 @@
-import type { Organization } from "../../../src/data/contracts/Organization.js";
-import { OrganizationType } from "../../../src/data/contracts/OrganizationType.js";
-import type { EducationSchema } from "../../../src/data/education/schemas/EducationSchema.js";
-import type { DataVerifier } from "./abstractions/DataVerifier.js";
+import type { Organization } from "../../../../src/data/contracts/Organization.js";
+import { OrganizationType } from "../../../../src/data/contracts/OrganizationType.js";
+import type { EducationSchema } from "../../../../src/data/education/schemas/EducationSchema.js";
+import type { DataVerifier } from "../abstractions/DataVerifier.js";
 
 export class EducationVerifier implements DataVerifier<EducationSchema>{
     private organizations: Organization[];

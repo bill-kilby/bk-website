@@ -1,5 +1,5 @@
-import type { PortfolioEntrySchema } from "../../../src/data/portfolio/schemas/PortfolioEntrySchema.js";
-import type { DataVerifier } from "./abstractions/DataVerifier.js";
+import type { PortfolioEntrySchema } from "../../../../src/data/portfolio/schemas/PortfolioEntrySchema.js";
+import type { DataVerifier } from "../abstractions/DataVerifier.js";
 
 export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema>{
     public verify(value: PortfolioEntrySchema): boolean {

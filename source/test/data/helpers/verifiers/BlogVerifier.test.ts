@@ -1,6 +1,6 @@
 import { BlogVerifier } from "./BlogVerifier.js";
-import { BlogSchema } from "../../../src/data/blogs/schemas/BlogSchema.js";
-import { BlogTag } from "../../../src/data/contracts/BlogTag.js";
+import { BlogSchema } from "../../../../src/data/blogs/schemas/BlogSchema.js";
+import { BlogTag } from "../../../../src/data/contracts/BlogTag.js";
 
 const verifier = new BlogVerifier();
 
