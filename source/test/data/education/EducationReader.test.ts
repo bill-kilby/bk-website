@@ -72,10 +72,8 @@ test("Read_GivenValidData_WithoutGrades_ReturnsExpectedObject", async () => {
 
 test("Read_GivenInvalidData_ThrowsError", async () => {
     // Assemble
-    const response = undefined;
-
     let reader = new EducationReader();
-    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
+    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response("invalidJson"));
 
     // Act + Assert
     await expect(reader.read("mock")).rejects.toThrow();

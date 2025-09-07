@@ -37,7 +37,7 @@ test("Read_GivenValidData_ReturnsExpectedObject", async () => {
 test("Read_GivenInvalidData_ThrowsError", async () => {
     // Assemble
     let reader = new WorkExperienceReader();
-    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
+    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response("invalidJson"));
 
     // Act + Assert
     await expect(reader.read("mock")).rejects.toThrow();
