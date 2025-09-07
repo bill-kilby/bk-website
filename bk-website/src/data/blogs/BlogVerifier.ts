@@ -4,8 +4,7 @@ import type { BlogSchema } from "./schemas/BlogSchema.js";
 
 export class BlogVerifier implements DataVerifier<BlogSchema>{
     public async verify(value: BlogSchema): Promise<boolean> {
-        return this.hasValidTags(value.tags)
-                && await this.hasBlogFile(value.path);
+        return this.hasValidTags(value.tags) && await this.hasBlogFile(value.path);
     }
 
     private async hasBlogFile(path : string) : Promise<boolean> {
@@ -14,7 +13,7 @@ export class BlogVerifier implements DataVerifier<BlogSchema>{
             return response.ok;
         } catch{
             return false;
-        }        
+        }
     }
 
     private hasValidTags(tags : string[]) : boolean{
