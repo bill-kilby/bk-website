@@ -48,7 +48,7 @@ test("Verify_GivenInvalidFromDate_ReturnsFalse", () => {
     // Assemble
     let verifier = new EducationVerifier(
         [
-            new Organization("ValidOrganization", OrganizationLocation.London, OrganizationType.Company)
+            new Organization("ValidOrganization", OrganizationLocation.London, OrganizationType.University)
         ]
     );
     let input = new EducationSchema(
@@ -70,7 +70,7 @@ test("Verify_GivenInvalidToDate_ReturnsFalse", () => {
     // Assemble
     let verifier = new EducationVerifier(
         [
-            new Organization("ValidOrganization", OrganizationLocation.London, OrganizationType.Company)
+            new Organization("ValidOrganization", OrganizationLocation.London, OrganizationType.University)
         ]
     );
     let input = new EducationSchema(
