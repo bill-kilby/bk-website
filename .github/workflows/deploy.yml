@@ -44,6 +44,7 @@ jobs:
         run: npm run test
 
   upload-artifact:
+    if: github.ref == 'refs/heads/main'
     needs: build-and-test
     environment:
       name: github-pages
