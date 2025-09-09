@@ -5,8 +5,6 @@ import { EducationVerifier } from "../helpers/verifiers/EducationVerifier.js";
 
 const entries = await getEntriesInFolder<EducationSchema>("education/");
 const orgs = await getOrganizations();
-console.log(orgs[0]);
-console.log(orgs[1]);
 const verifier = new EducationVerifier(orgs);
 
 
