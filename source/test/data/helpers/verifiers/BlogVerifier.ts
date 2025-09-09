@@ -1,3 +1,4 @@
+import { promises as fs } from "fs";
 import type { BlogSchema } from "../../../../src/data/blogs/schemas/BlogSchema.js";
 import { BlogTag } from "../../../../src/data/contracts/BlogTag.js";
 import type { DataVerifier } from "../abstractions/DataVerifier.js";
@@ -9,8 +10,8 @@ export class BlogVerifier implements DataVerifier<BlogSchema>{
 
     private async hasBlogFile(path : string) : Promise<boolean> {
         try{
-            let response = await fetch(path);
-            return response.ok;
+            await fs.access(path);
+            return true;
         } catch{
             return false;
         }

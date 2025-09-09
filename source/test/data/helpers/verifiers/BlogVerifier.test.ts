@@ -1,6 +1,7 @@
 import { BlogVerifier } from "./BlogVerifier.js";
 import { BlogSchema } from "../../../../src/data/blogs/schemas/BlogSchema.js";
 import { BlogTag } from "../../../../src/data/contracts/BlogTag.js";
+import { promises as fs } from "fs";
 
 const verifier = new BlogVerifier();
 
@@ -14,7 +15,7 @@ test.each(tags)(
     async (tag) => {
         // Assemble
         let input = new BlogSchema("TestBlogTitle", [tag], "TestBlogPath");
-        let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response("validMdFile"));
+        let spy = vi.spyOn(fs, "access").mockResolvedValue();
 
         // Act
         let result = await verifier.verify(input)
