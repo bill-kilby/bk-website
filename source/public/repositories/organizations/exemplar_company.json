@@ -1,5 +1,5 @@
 {
     "name": "ExemplarCompany",
     "location": "United Kingdom",
-    "type": "Company"
+    "organizationType": "Company"
 }
