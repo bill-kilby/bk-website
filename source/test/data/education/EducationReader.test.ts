@@ -1,5 +1,4 @@
 import { EducationReader } from "../../../src/data/education/EducationReader.js";
-import { EducationVerifier } from "../../../src/data/education/EducationVerifier.js";
 
 test("Read_GivenValidData_WithGrades_ReturnsExpectedObject", async () => {
     // Assemble
@@ -16,9 +15,8 @@ test("Read_GivenValidData_WithGrades_ReturnsExpectedObject", async () => {
         ]
     });
     
-    let reader = new EducationReader([]);
+    let reader = new EducationReader();
     let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
-    vi.spyOn(EducationVerifier.prototype, 'verify').mockReturnValue(true);
 
     // Act
     let result = await reader.read("mock")
@@ -51,9 +49,8 @@ test("Read_GivenValidData_WithoutGrades_ReturnsExpectedObject", async () => {
         ]
     });
     
-    let reader = new EducationReader([]);
+    let reader = new EducationReader();
     let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
-    vi.spyOn(EducationVerifier.prototype, 'verify').mockReturnValue(true);
 
     // Act
     let result = await reader.read("mock")
@@ -75,11 +72,8 @@ test("Read_GivenValidData_WithoutGrades_ReturnsExpectedObject", async () => {
 
 test("Read_GivenInvalidData_ThrowsError", async () => {
     // Assemble
-    const response = undefined;
-
-    let reader = new EducationReader([]);
-    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
-    vi.spyOn(EducationVerifier.prototype, 'verify').mockReturnValue(false);
+    let reader = new EducationReader();
+    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response("invalidJson"));
 
     // Act + Assert
     await expect(reader.read("mock")).rejects.toThrow();
@@ -90,7 +84,7 @@ test("Read_GivenInvalidData_ThrowsError", async () => {
 
 test("Read_GivenInvalidPath_ThrowsError", async () => {
     // Assemble
-    let reader = new EducationReader([]);
+    let reader = new EducationReader();
 
     // Act + Assert
     await expect(reader.read("invalidPath")).rejects.toThrow();

@@ -1,17 +1,11 @@
 import type { DataReader } from "../common/DataReader.js";
 import { PortfolioEntry } from "../contracts/PortfolioEntry.js";
 import type { PortfolioTechnology } from "../contracts/PortfolioTechnology.js";
-import { PortfolioEntryVerifier } from "./PortfolioEntryVerifier.js";
 import type { PortfolioEntrySchema } from "./schemas/PortfolioEntrySchema.js";
 
 export class PortfolioEntryReader implements DataReader<PortfolioEntry>{
-    private verifier = new PortfolioEntryVerifier();
-
     public async read(path: string): Promise<PortfolioEntry> {
         const schema = await this.readJson(path);
-        const isValid = this.verifier.verify(schema);
-        
-        if (!isValid) throw new Error(`Invalid schema: ${JSON.stringify(schema)}.`);
 
         return new PortfolioEntry(
             schema.title,

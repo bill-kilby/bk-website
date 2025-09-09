@@ -1,7 +1,7 @@
-import { OrganizationLocation } from "../../../src/data/contracts/OrganizationLocation.js";
-import { OrganizationType } from "../../../src/data/contracts/OrganizationType.js";
-import { OrganizationSchema } from "../../../src/data/organizations/schemas/OrganizationSchema.js";
-import { OrganizationVerifier } from "../../../src/data/organizations/OrganizationVerifier.js";
+import { OrganizationLocation } from "../../../../src/data/contracts/OrganizationLocation.js";
+import { OrganizationType } from "../../../../src/data/contracts/OrganizationType.js";
+import { OrganizationSchema } from "../../../../src/data/organizations/schemas/OrganizationSchema.js";
+import { OrganizationVerifier } from "./OrganizationVerifier.js";
 
 const verifier = new OrganizationVerifier();
 

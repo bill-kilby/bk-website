@@ -1,0 +1,11 @@
+{
+    "fromDate": "2025-01-01",
+    "toDate": "2025-01-01",
+    "company": "ExemplarCompany",
+    "highlights":[
+        {
+            "title": "ExampleHighlightTitle",
+            "description": "ExampleHighlightGrade"
+        }
+    ]
+}
