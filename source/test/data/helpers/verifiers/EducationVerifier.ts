@@ -13,10 +13,29 @@ export class EducationVerifier implements DataVerifier<EducationSchema>{
     public verify(value: EducationSchema): boolean {
         let organization = this.organizations.find(v => v.name === value.school);
 
-        if(organization === undefined) return false;
-        if(!this.validOrganizationType(organization.organizationType)) return false;
-        if(!this.validDate(value.fromDate)) return false;
-        if(!this.validDate(value.toDate)) return false;
+        if(organization === undefined)
+        {
+            console.error(`Organization does not exist: ${value.school}.`);
+            return false;
+        }
+        
+        if (!this.validOrganizationType(organization.organizationType))
+        {
+            console.error(`Organization type does not exist, or is invalid: ${organization.organizationType}`);
+            return false;
+        }
+
+        if(!this.validDate(value.fromDate))
+        {
+            console.error(`From date is not in the correct format (YYYY-MM-DD): ${value.fromDate}`);
+            return false;
+        }
+
+        if(!this.validDate(value.toDate))
+        {
+            console.error(`To date is not in the correct format (YYYY-MM-DD): ${value.toDate}`);
+            return false;
+        }
 
         return true;
     }
