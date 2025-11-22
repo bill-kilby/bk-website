@@ -16,7 +16,7 @@ test.each(entries)(
         // Assemble
 
         // Act
-        let result = await verifier.verify(entry)
+        let result = await verifier.verify(entry);
 
         // Assert
         expect(result).toBe(true);
