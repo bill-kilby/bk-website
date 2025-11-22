@@ -6,16 +6,21 @@ type EntryProps = {
 }
 
 function EntryDisplay({ entry } : EntryProps) {
-    const thumbnailPath = `images/${entry.thumbnail}`;
+    const thumbnailPath = `images/${entry!.thumbnail}`;
 
     return (
-        <div className="w-88 h-fit bg-slate-950 rounded-xl p-3">
+        <button onClick={() => alert("TODO: Make a popup with more information")}
+                className="w-88 h-fit bg-slate-950 rounded-xl p-3 cursor-pointer 
+                    duration-200 transition-transform hover:scale-105 hover:rotate-1">
+
             <img className="w-full h-16 rounded-lg object-cover" src={thumbnailPath} />
+
             <div className="w-full text-center text-2xl py-2 text-white font-bold">
-                {entry.title}
+                {entry!.title}
             </div>
-            <TechnologyDisplay technologies={entry.technologies} />
-        </div>
+
+            <TechnologyDisplay technologies={entry!.technologies} />
+        </button>
     )
 }
 
