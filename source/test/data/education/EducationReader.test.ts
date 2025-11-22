@@ -1,6 +1,6 @@
 import { EducationReader } from "../../../src/data/education/EducationReader.js";
 
-test("Read_GivenValidData_WithGrades_ReturnsExpectedObject", async () => {
+test("Read_GivenValidData_WithGrades_ReturnsExpectedObject", () => {
     // Assemble
     const response = JSON.stringify({
         fromDate: "2025-01-01",
@@ -16,10 +16,9 @@ test("Read_GivenValidData_WithGrades_ReturnsExpectedObject", async () => {
     });
     
     let reader = new EducationReader();
-    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
 
     // Act
-    let result = await reader.read("mock")
+    let result = reader.read(response)
 
     // Assert
     expect(result).not.toBeNull();
@@ -31,12 +30,9 @@ test("Read_GivenValidData_WithGrades_ReturnsExpectedObject", async () => {
     expect(result.modules.length).toBe(1);
     expect(result.modules[0]?.title).toBe("TestModuleTitle");
     expect(result.modules[0]?.grade).toBe("TestModuleGrade");
-
-    // Cleanup
-    spy.mockClear();
 });
 
-test("Read_GivenValidData_WithoutGrades_ReturnsExpectedObject", async () => {
+test("Read_GivenValidData_WithoutGrades_ReturnsExpectedObject", () => {
     // Assemble
     const response = JSON.stringify({
         fromDate: "2025-01-01",
@@ -50,10 +46,9 @@ test("Read_GivenValidData_WithoutGrades_ReturnsExpectedObject", async () => {
     });
     
     let reader = new EducationReader();
-    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
 
     // Act
-    let result = await reader.read("mock")
+    let result = reader.read(response)
 
     // Assert
     expect(result).not.toBeNull();
@@ -65,27 +60,12 @@ test("Read_GivenValidData_WithoutGrades_ReturnsExpectedObject", async () => {
     expect(result.modules.length).toBe(1);
     expect(result.modules[0]?.title).toBe("TestModuleTitle");
     expect(result.modules[0]?.grade).toBe(undefined);
-
-    // Cleanup
-    spy.mockClear();
 });
 
-test("Read_GivenInvalidData_ThrowsError", async () => {
-    // Assemble
-    let reader = new EducationReader();
-    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response("invalidJson"));
-
-    // Act + Assert
-    await expect(reader.read("mock")).rejects.toThrow();
-
-    // Cleanup
-    spy.mockClear();
-});
-
-test("Read_GivenInvalidPath_ThrowsError", async () => {
+test("Read_GivenInvalidData_ThrowsError", () => {
     // Assemble
     let reader = new EducationReader();
 
     // Act + Assert
-    await expect(reader.read("invalidPath")).rejects.toThrow();
+    expect(() => reader.read("invalidData")).toThrowError();
 });

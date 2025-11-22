@@ -1,7 +1,7 @@
 import { OrganizationReader } from "../../../src/data/organizations/OrganizationReader.js";
 import { OrganizationLocation } from "../../../src/data/contracts/OrganizationLocation.js";
 import { OrganizationType } from "../../../src/data/contracts/OrganizationType.js";
-import { test, vi } from "vitest";
+import { test } from "vitest";
 
 const response = JSON.stringify({
     name: "TestCompany",
@@ -9,40 +9,24 @@ const response = JSON.stringify({
     organizationType: "Company",
     })
 
-test("Read_GivenValidData_ReturnsExpectedObject", async () => {
+test("Read_GivenValidData_ReturnsExpectedObject", () => {
     // Assemble
     let reader = new OrganizationReader();
-    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
 
     // Act
-    let result = await reader.read("mock")
+    let result = reader.read(response)
 
     // Assert
     expect(result).not.toBeNull();
     expect(result.name).toBe("TestCompany");
     expect(result.location).toBe(OrganizationLocation.UnitedKingdom);
     expect(result.organizationType).toBe(OrganizationType.Company);
-
-    // Cleanup
-    spy.mockClear();
 });
 
-test("Read_GivenInvalidData_ThrowsError", async () => {
-    // Assemble
-    let reader = new OrganizationReader();
-    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response("invalidJson"));
-
-    // Act + Assert
-    await expect(reader.read("mock")).rejects.toThrow();
-
-    // Cleanup
-    spy.mockClear();
-});
-
-test("Read_GivenInvalidPath_ThrowsError", async () => {
+test("Read_GivenInvalidData_ThrowsError", () => {
     // Assemble
     let reader = new OrganizationReader();
 
     // Act + Assert
-    await expect(reader.read("invalidPath")).rejects.toThrow();
+    expect(() => reader.read("invalidData")).toThrowError();
 });
