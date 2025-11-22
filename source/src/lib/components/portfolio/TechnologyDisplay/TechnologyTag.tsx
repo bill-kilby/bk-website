@@ -13,9 +13,9 @@ function TechnologyTag( {technology} : TechnologyTagProps){
 
     return (
         <div 
-            className="w-fit h-fit py-0.5 px-2 italic text-gray-100 rounded-lg"
+            className="w-fit h-fit py-0.5 px-2 text-center italic text-gray-100 rounded-lg"
             style={{ backgroundColor: MapTechnologyToColour(technology!)}}>
-                {technology}
+                {technology} 
         </div>
     )
 }
