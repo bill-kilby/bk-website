@@ -3,7 +3,7 @@ import { getEntriesInFolder } from "../helpers/entryGatherer.js";
 import { getOrganizations } from "../helpers/testOrganizationLoad.js";
 import { EducationVerifier } from "../helpers/verifiers/EducationVerifier.js";
 
-const entries = await getEntriesInFolder<EducationSchema>("education/");
+const entries = await getEntriesInFolder<EducationSchema>("education");
 const orgs = await getOrganizations();
 const verifier = new EducationVerifier(orgs);
 

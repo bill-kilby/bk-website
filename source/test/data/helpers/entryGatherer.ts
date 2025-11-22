@@ -1,23 +1,23 @@
-import { readdirSync } from "fs";
-import { readFile } from "fs/promises";
-import { join } from "path";
+const blogs = import.meta.glob('/src/repositories/blogs/*.json', { eager: true });
+const education = import.meta.glob('/src/repositories/education/*.json', { eager: true });
+const organizations = import.meta.glob('/src/repositories/organizations/*.json', { eager: true });
+const portfolio = import.meta.glob('/src/repositories/portfolio/*.json', { eager: true });
+const work_experience = import.meta.glob('/src/repositories/work_experience/*.json', { eager: true });
 
-const basePath = join(process.cwd(), "public", "repositories");
-
-export async function getEntriesInFolder<T>(type: string): Promise<T[]> {
-  const folderPath = join(basePath, type);
-  const filePaths = getFilePathsInFolder(folderPath);
-
-  return Promise.all(filePaths.map((path) => toSchema<T>(path)));
-}
-
-function getFilePathsInFolder(path: string): string[] {
-  return readdirSync(path, { withFileTypes: true })
-    .filter((v) => v.isFile())
-    .map((v) => join(path, v.name));
-}
-
-async function toSchema<T>(path: string): Promise<T> {
-  const json = await readFile(path, "utf-8");
-  return JSON.parse(json) as T;
+export function getEntriesInFolder<T>(type: string): T[] {
+  switch (type){
+    case "blogs":
+      return Object.values(blogs) as T[];
+    case "education":
+      return Object.values(education) as T[];
+    case "organizations":
+      return Object.values(organizations) as T[];
+    case "portfolio":
+      return Object.values(portfolio) as T[];
+    case "work_experience":
+      return Object.values(work_experience) as T[];
+    default:
+      console.error(`Unknown repository type: ${type}`);
+      return [];
+  }
 }

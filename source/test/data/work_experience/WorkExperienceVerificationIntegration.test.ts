@@ -3,7 +3,7 @@ import { getEntriesInFolder } from "../helpers/entryGatherer.js";
 import { getOrganizations } from "../helpers/testOrganizationLoad.js";
 import { WorkExperienceVerifier } from "../helpers/verifiers/WorkExperienceVerifier.js";
 
-const entries = await getEntriesInFolder<WorkExperienceSchema>("work_experience/");
+const entries = await getEntriesInFolder<WorkExperienceSchema>("work_experience");
 const orgs = await getOrganizations();
 const verifier = new WorkExperienceVerifier(orgs);
 

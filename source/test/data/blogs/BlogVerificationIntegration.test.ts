@@ -2,7 +2,7 @@ import { BlogSchema } from "../../../src/data/blogs/schemas/BlogSchema.js";
 import { getEntriesInFolder } from "../helpers/entryGatherer.js";
 import { BlogVerifier } from "../helpers/verifiers/BlogVerifier.js";
 
-const entries = await getEntriesInFolder<BlogSchema>("blogs/");
+const entries = await getEntriesInFolder<BlogSchema>("blogs");
 const verifier = new BlogVerifier();
 
 test("EnsureExemplarExists", () => {

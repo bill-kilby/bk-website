@@ -2,7 +2,7 @@ import type { OrganizationSchema } from "../../../src/data/organizations/schemas
 import { getEntriesInFolder } from "../helpers/entryGatherer.js";
 import { OrganizationVerifier } from "../helpers/verifiers/OrganizationVerifier.js";
 
-const entries = await getEntriesInFolder<OrganizationSchema>("organizations/");
+const entries = await getEntriesInFolder<OrganizationSchema>("organizations");
 const verifier = new OrganizationVerifier();
 
 test("EnsureExemplarExists", () => {
