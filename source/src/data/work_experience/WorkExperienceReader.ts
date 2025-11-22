@@ -5,8 +5,8 @@ import type { WorkExperienceHighlightSchema } from "./schemas/WorkExperienceHigh
 import { WorkExperienceSchema } from "./schemas/WorkExperienceSchema.js";
 
 export class WorkExperienceReader implements DataReader<WorkExperience>{
-    public async read(path: string): Promise<WorkExperience> {
-        const schema = await this.readJson(path);
+    public read(json: string): WorkExperience {
+        const schema = this.readJson(json);
 
         return new WorkExperience(
             new Date(schema.fromDate),
@@ -25,9 +25,7 @@ export class WorkExperienceReader implements DataReader<WorkExperience>{
         );
     }
     
-    private async readJson(path: string): Promise<WorkExperienceSchema> {
-        const result = await fetch(path);
-        const json = await result.text();
+    private readJson(json: string): WorkExperienceSchema {
         const schema: WorkExperienceSchema = JSON.parse(json);
         return schema;
     }

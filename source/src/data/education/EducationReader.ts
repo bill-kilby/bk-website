@@ -6,8 +6,8 @@ import type { EducationSchema } from "./schemas/EducationSchema.js";
 
 export class EducationReader implements DataReader<Education>{
 
-    public async read(path: string): Promise<Education> {
-        const schema = await this.readJson(path);
+    public read(json: string): Education {
+        const schema = this.readJson(json);
 
         return new Education(
             new Date(schema.fromDate),
@@ -27,9 +27,7 @@ export class EducationReader implements DataReader<Education>{
         );
     }
     
-    private async readJson(path: string): Promise<EducationSchema> {
-        const result = await fetch(path);
-        const json = await result.text();
+    private readJson(json: string): EducationSchema {
         const schema: EducationSchema = JSON.parse(json);
         return schema;
     }

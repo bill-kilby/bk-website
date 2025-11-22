@@ -5,8 +5,8 @@ import type { OrganizationLocation } from '../contracts/OrganizationLocation.js'
 import type { OrganizationType } from '../contracts/OrganizationType.js';
 
 export class OrganizationReader implements DataReader<Organization>{
-    public async read(path: string): Promise<Organization> {
-        const schema = await this.readJson(path);
+    public read(json: string): Organization {
+        const schema = this.readJson(json);
 
         return new Organization(
             schema.name,
@@ -15,9 +15,7 @@ export class OrganizationReader implements DataReader<Organization>{
         )
     }
 
-    private async readJson(path: string): Promise<OrganizationSchema> {
-        const result = await fetch(path);
-        const json = await result.text();
+    private readJson(json: string): OrganizationSchema {
         const schema: OrganizationSchema = JSON.parse(json);
         return schema;
     }
