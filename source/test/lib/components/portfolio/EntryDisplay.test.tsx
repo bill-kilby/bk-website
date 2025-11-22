@@ -12,6 +12,7 @@ test("EntryDisplay_RendersRelevantData", () => {
         "TestThumbnail",
         ["TestImages"]
     );
+    const expectedImagePath = `images/${entry.thumbnail}`;
 
     // Act
     render(<EntryDisplay entry={entry} />);
@@ -21,7 +22,7 @@ test("EntryDisplay_RendersRelevantData", () => {
     
     expect(screen.getByRole("img")).toBeInTheDocument();
     const img = screen.getByRole("img");
-    expect(img).toHaveAttribute("src", entry.thumbnail);
+    expect(img).toHaveAttribute("src", expectedImagePath);
 
     expect(screen.getByText(PortfolioTechnology.CSharp)).toBeInTheDocument();
 });
