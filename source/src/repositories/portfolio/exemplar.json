@@ -4,10 +4,8 @@
     "technologies":[
         "C#"
     ],
-    "thumbnail": "Exemplar/Portfolio/Entry/Thumbnail/Path",
+    "thumbnail": "exemplar_image.png",
     "images":[
-        "Exemplar/Portfolio/Entry/Image1",
-        "Exemplar/Portfolio/Entry/Image2",
-        "Exemplar/Portfolio/Entry/Image3"
+        "exemplar_image.png"
     ]
 }
