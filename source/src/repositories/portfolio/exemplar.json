@@ -1,0 +1,11 @@
+{
+    "title": "ExemplarPortfolioEntryTitle",
+    "description": "ExemplarPortfolioEntryDescription",
+    "technologies":[
+        "C#"
+    ],
+    "thumbnail": "exemplar_image.png",
+    "images":[
+        "exemplar_image.png"
+    ]
+}

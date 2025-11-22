@@ -11,36 +11,70 @@ for (const tech of Object.values(PortfolioTechnology)) {
 
 test.each(techs)(
     "Verify_GivenValidData_ReturnsTrue_ForTech%s",
-    (tech) => {
+    async (tech) => {
         // Assemble
         let input = new PortfolioEntrySchema(
             "TestTitle",
             "TestDescription",
             [tech],
-            "TestThumbnailPath",
-            []
+            "exemplar_image.png",
+            ["exemplar_image.png"]
         )
 
         // Act
-        let result = verifier.verify(input)
+        let result = await verifier.verify(input)
 
         // Assert
         expect(result).toBe(true);
     }
 );
 
-test("Verify_GivenInvalidTechnology_ReturnsFalse", () => {
+test("Verify_GivenInvalidThumbnail_ReturnsFalse", async () => {
+        // Assemble
+        let input = new PortfolioEntrySchema(
+            "TestTitle",
+            "TestDescription",
+            [],
+            "InvalidThumbnail",
+            []
+        )
+
+        // Act
+        let result = await verifier.verify(input)
+
+        // Assert
+        expect(result).toBe(false);
+});
+
+test("Verify_GivenInvalidImages_ReturnsFalse", async () => {
+        // Assemble
+        let input = new PortfolioEntrySchema(
+            "TestTitle",
+            "TestDescription",
+            [],
+            "exemplar_image.png",
+            ["InvalidImage"]
+        )
+
+        // Act
+        let result = await verifier.verify(input)
+
+        // Assert
+        expect(result).toBe(false);
+});
+
+test("Verify_GivenInvalidTechnology_ReturnsFalse", async () => {
     // Assemble
         let input = new PortfolioEntrySchema(
             "TestTitle",
             "TestDescription",
             ["InvalidTechnology"],
-            "TestThumbnailPath",
+            "exemplar_image.png",
             []
         )
 
     // Act
-    let result = verifier.verify(input)
+    let result = await verifier.verify(input)
 
     // Assert
     expect(result).toBe(false);

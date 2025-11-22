@@ -6,7 +6,7 @@ import { getEntriesInFolder } from "./entryGatherer.js";
 
 export async function getOrganizations() : Promise<Organization[]> {
     try{
-        const path = await getEntriesInFolder<OrganizationSchema>("organizations/");
+        const path = await getEntriesInFolder<OrganizationSchema>("organizations");
         return path.map(v => toDomain(v));
     } catch {
         throw new Error("Invalid Organization was present! Please check Organization Integration tests.");

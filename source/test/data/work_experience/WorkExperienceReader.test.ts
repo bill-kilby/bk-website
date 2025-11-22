@@ -12,13 +12,12 @@ const response = JSON.stringify({
     ]
 })
 
-test("Read_GivenValidData_ReturnsExpectedObject", async () => {
+test("Read_GivenValidData_ReturnsExpectedObject", () => {
     // Assemble
     let reader = new WorkExperienceReader();
-    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(response));
 
     // Act
-    let result = await reader.read("mock")
+    let result = reader.read(response)
 
     // Assert
     expect(result).not.toBeNull();
@@ -29,27 +28,12 @@ test("Read_GivenValidData_ReturnsExpectedObject", async () => {
     expect(result.highlights.length).toBe(1);
     expect(result.highlights[0]?.title).toBe("TestHighlightTitle");
     expect(result.highlights[0]?.description).toBe("TestHighlightDescription");
-
-    // Cleanup
-    spy.mockClear();
 });
 
-test("Read_GivenInvalidData_ThrowsError", async () => {
-    // Assemble
-    let reader = new WorkExperienceReader();
-    let spy = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response("invalidJson"));
-
-    // Act + Assert
-    await expect(reader.read("mock")).rejects.toThrow();
-
-    // Cleanup
-    spy.mockClear();
-});
-
-test("Read_GivenInvalidPath_ThrowsError", async () => {
+test("Read_GivenInvalidData_ThrowsError", () => {
     // Assemble
     let reader = new WorkExperienceReader();
 
     // Act + Assert
-    await expect(reader.read("invalidPath")).rejects.toThrow();
+    expect(() => reader.read("invalidData")).toThrowError();
 });

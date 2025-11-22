@@ -2,7 +2,7 @@ import type { PortfolioEntrySchema } from "../../../src/data/portfolio/schemas/P
 import { getEntriesInFolder } from "../helpers/entryGatherer.js";
 import { PortfolioEntryVerifier } from "../helpers/verifiers/PortfolioEntryVerifier.js";
 
-const entries = await getEntriesInFolder<PortfolioEntrySchema>("portfolio/");
+const entries = await getEntriesInFolder<PortfolioEntrySchema>("portfolio");
 const verifier = new PortfolioEntryVerifier();
 
 test("EnsureExemplarExists", () => {
@@ -16,7 +16,7 @@ test.each(entries)(
         // Assemble
 
         // Act
-        let result = await verifier.verify(entry)
+        let result = await verifier.verify(entry);
 
         // Assert
         expect(result).toBe(true);

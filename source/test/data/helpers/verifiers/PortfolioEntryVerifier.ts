@@ -1,13 +1,36 @@
+import { promises as fs } from "fs";
 import type { PortfolioEntrySchema } from "../../../../src/data/portfolio/schemas/PortfolioEntrySchema.js";
 import type { DataVerifier } from "../abstractions/DataVerifier.js";
+import { join } from "path";
 
 export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema>{
-    public verify(value: PortfolioEntrySchema): boolean {
-        return this.verifyTechnologies(value.technologies);
+    private basePath = join(process.cwd(), "public", "images");
+
+    public async verify(value: PortfolioEntrySchema): Promise<boolean> {
+        return this.verifyTechnologies(value.technologies)
+            && await this.imageExists(value.thumbnail)
+            && await this.verifyImages(value.images);
+    }
+
+    private async verifyImages(images: string[]) : Promise<boolean> {
+        const results = await Promise.all(images.map(img => this.imageExists(img)));
+        return results.every(exists => exists);
     }
 
     private verifyTechnologies(technologies: string[]): boolean {
         return technologies.every(technology => this.validTechnology(technology));
+    }
+
+    private async imageExists(path: string) : Promise<boolean>{
+        const imagePath = join(this.basePath, path);
+        
+        try{
+            await fs.access(imagePath);
+            return true;
+        } catch{
+            console.log(`Image does not exist: ${imagePath}`);
+            return false;
+        }
     }
 
     private validTechnology(technology : string) : boolean{

@@ -4,8 +4,8 @@ import type { BlogTag } from "../contracts/BlogTag.js";
 import type { BlogSchema } from "./schemas/BlogSchema.js";
 
 export class BlogReader implements DataReader<Blog>{
-    public async read(path: string): Promise<Blog> {
-        const schema = await this.readJson(path);
+    public read(json: string): Blog {
+        const schema = this.readJson(json);
 
         return new Blog(
             schema.title,
@@ -18,9 +18,7 @@ export class BlogReader implements DataReader<Blog>{
         return tags.map(v => v as BlogTag);
     }
     
-    private async readJson(path: string): Promise<BlogSchema> {
-        const result = await fetch(path);
-        const json = await result.text();
+    private readJson(json: string): BlogSchema {
         const schema: BlogSchema = JSON.parse(json);
         return schema;
     }

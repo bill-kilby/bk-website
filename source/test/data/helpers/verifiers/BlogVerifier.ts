@@ -5,7 +5,7 @@ import type { DataVerifier } from "../abstractions/DataVerifier.js";
 import { join } from "path";
 
 export class BlogVerifier implements DataVerifier<BlogSchema>{
-    private basePath = join(process.cwd(), "public", "repositories", "blogs");
+    private basePath = join(process.cwd(), "public", "blog_mds");
 
     public async verify(value: BlogSchema): Promise<boolean> {
         const path = join(this.basePath, value.path);
@@ -18,7 +18,7 @@ export class BlogVerifier implements DataVerifier<BlogSchema>{
             await fs.access(path);
             return true;
         } catch{
-            console.error(`Blog is missing file ${path}`)
+            console.error(`Blog is missing file ${path}`);
             return false;
         }
     }

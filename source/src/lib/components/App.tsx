@@ -1,10 +1,9 @@
-import '../assets/App.css'
+import '../assets/style.css'
+import Portfolio from './portfolio/Portfolio.js';
 
 function App() {
   return (
-    <>
-      <h1>Website currently under renovations. Check back soon!</h1>
-    </>
+    <Portfolio />
   )
 }
 
