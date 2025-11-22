@@ -7,7 +7,7 @@ type PortfolioRowProps = {
 
 function PortfolioRow( { entries } : PortfolioRowProps){
     return (
-        <div className="w-full h-fit flex justify-between">
+        <div className="w-full h-fit flex flex-wrap justify-center gap-4">
             {
                 entries.map((entry, index) => (
                     <EntryDisplay key={index} entry={entry} />
