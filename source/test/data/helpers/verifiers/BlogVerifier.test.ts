@@ -43,6 +43,7 @@ test("Verify_GivenInvalidTag_ReturnsFalse", async () => {
     spy.mockClear();
 });
 
+// TODO: This is not doing what it expects - it is passing because of the above; it is identical.
 test("Verify_GivenPathWithNoBlogFile_ReturnsFalse", async () => {
     // Assemble
     let input = new BlogSchema("TestBlogTitle", ["InvalidTag"], "TestBlogPath");
