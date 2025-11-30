@@ -1,4 +1,4 @@
-import type { PortfolioEntry } from "../../../data/contracts/PortfolioEntry.js";
+import type { PortfolioEntry } from "../../../../data/contracts/PortfolioEntry.js";
 import TechnologyDisplay from "./TechnologyDisplay/TechnologyDisplay.js";
 
 type EntryDisplayProps = {
@@ -16,7 +16,8 @@ function EntryDisplay({ entry } : EntryDisplayProps) {
     return (
         <button onClick={handleClick}
                 className="w-88 h-fit bg-slate-950 rounded-xl p-3 cursor-pointer relative 
-                    duration-200 transition-transform hover:scale-105 hover:rotate-1">
+                    duration-200 transition-transform hover:scale-105 hover:rotate-1"
+                id={`${entry.title}`}>
 
             <img className="w-full h-16 rounded-lg object-cover" src={thumbnailPath} />
 

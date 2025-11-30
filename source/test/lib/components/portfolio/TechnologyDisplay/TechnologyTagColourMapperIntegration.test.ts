@@ -1,5 +1,5 @@
 import { PortfolioTechnology } from "../../../../../src/data/contracts/PortfolioTechnology.js";
-import MapTechnologyToColour from "../../../../../src/lib/components/portfolio/TechnologyDisplay/TechnologyTagColourMapper.js";
+import MapTechnologyToColour from "../../../../../src/lib/components/Portfolio/Display/TechnologyDisplay/TechnologyTagColourMapper.js";
 
 const technologies = Object.values(PortfolioTechnology);
 

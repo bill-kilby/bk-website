@@ -1,4 +1,4 @@
-import type { PortfolioEntry } from "../../../data/contracts/PortfolioEntry.js"
+import type { PortfolioEntry } from "../../../../data/contracts/PortfolioEntry.js";
 import PortfolioRow from "./PortfolioRow.js"
 
 type PortfolioYearProps = {
@@ -8,8 +8,6 @@ type PortfolioYearProps = {
 
 
 function PortfolioYear({ year, entries } : PortfolioYearProps){
-
-    
     return (
         <div>
             <div className="w-full hfit py-4 text-5xl font-bold text-white underline text-center">

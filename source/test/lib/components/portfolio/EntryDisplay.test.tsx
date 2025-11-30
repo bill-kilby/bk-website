@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { PortfolioEntry } from "../../../../src/data/contracts/PortfolioEntry.js";
 import { PortfolioTechnology } from "../../../../src/data/contracts/PortfolioTechnology.js";
-import EntryDisplay from "../../../../src/lib/components/portfolio/EntryDisplay.js";
+import EntryDisplay from "../../../../src/lib/components/Portfolio/Display/EntryDisplay.js";
 
 test("EntryDisplay_RendersRelevantData", () => {
     // Assemble

@@ -1,4 +1,4 @@
-import { PortfolioEntry } from "../../../data/contracts/PortfolioEntry.js"
+import type { PortfolioEntry } from "../../../../data/contracts/PortfolioEntry.js";
 import EntryDisplay from "./EntryDisplay.js";
 
 type PortfolioRowProps = {

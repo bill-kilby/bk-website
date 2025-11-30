@@ -1,4 +1,4 @@
-import type { PortfolioTechnology } from "../../../../data/contracts/PortfolioTechnology.js"
+import type { PortfolioTechnology } from "../../../../../data/contracts/PortfolioTechnology.js";
 import TechnologyTag from "./TechnologyTag.js"
 
 type TechnologyDisplayProps = {
