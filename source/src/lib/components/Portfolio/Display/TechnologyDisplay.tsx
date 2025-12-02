@@ -1,5 +1,5 @@
-import type { PortfolioTechnology } from "../../../../../data/contracts/PortfolioTechnology.js";
-import TechnologyTag from "./TechnologyTag.js"
+import type { PortfolioTechnology } from "../../../../data/contracts/PortfolioTechnology.js";
+import TechnologyTag from "../TechnologyTag.js";
 
 type TechnologyDisplayProps = {
     technologies : PortfolioTechnology[]

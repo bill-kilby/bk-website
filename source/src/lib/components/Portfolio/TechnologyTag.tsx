@@ -1,4 +1,4 @@
-import type { PortfolioTechnology } from "../../../../../data/contracts/PortfolioTechnology.js";
+import type { PortfolioTechnology } from "../../../data/contracts/PortfolioTechnology.js";
 import MapTechnologyToColour from "./TechnologyTagColourMapper.js";
 
 type TechnologyTagProps = {

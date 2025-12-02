@@ -1,4 +1,4 @@
-import { PortfolioTechnology } from "../../../../../data/contracts/PortfolioTechnology.js";
+import { PortfolioTechnology } from "../../../data/contracts/PortfolioTechnology.js";
 
 function MapTechnologyToColour(technology : PortfolioTechnology) : string {
 
