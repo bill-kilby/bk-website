@@ -1,6 +1,6 @@
 import { createContext, useMemo } from "react";
-import type { PortfolioEntry } from "../../../data/contracts/PortfolioEntry.js";
-import { PortfolioEntryReader } from "../../../data/portfolio/PortfolioEntryReader.js";
+import type { PortfolioEntry } from "../../data/contracts/PortfolioEntry.js";
+import { PortfolioEntryReader } from "../../data/portfolio/PortfolioEntryReader.js";
 
 type YearMap = Record<number, PortfolioEntry[]>;
 type TitleMap = Record<string, PortfolioEntry>;
