@@ -8,17 +8,23 @@ export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema
 
     public async verify(value: PortfolioEntrySchema): Promise<boolean> {
         return this.verifyTechnologies(value.technologies)
+            && this.verifyLinks(value.links)
             && await this.imageExists(value.thumbnail)
             && await this.verifyImages(value.images);
     }
 
     private async verifyImages(images: string[]) : Promise<boolean> {
-        const results = await Promise.all(images.map(img => this.imageExists(img)));
-        return results.every(exists => exists);
+        return this.verifyImageCount(images)
+            && await this.verifyImagesExist(images);
     }
 
-    private verifyTechnologies(technologies: string[]): boolean {
-        return technologies.every(technology => this.validTechnology(technology));
+    private verifyImageCount(images: string[]) : boolean {
+        return images.length <= 3;
+    }
+
+    private async verifyImagesExist(images: string[]) : Promise<boolean> {
+        const results = await Promise.all(images.map(img => this.imageExists(img)));
+        return results.every(exists => exists);
     }
 
     private async imageExists(path: string) : Promise<boolean>{
@@ -33,6 +39,10 @@ export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema
         }
     }
 
+    private verifyTechnologies(technologies: string[]): boolean {
+        return technologies.every(technology => this.validTechnology(technology));
+    }
+
     private validTechnology(technology : string) : boolean{
         switch (technology){
             case "C#":
@@ -40,5 +50,20 @@ export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema
             default:
                 return false;
         }
-    } 
+    }
+
+    private verifyLinks(links: string[]) : boolean{
+        console.log(links);
+        return links.every(link => this.validLink(link));
+    }
+
+    private validLink(link: string) : boolean {
+        try {
+            new URL(link);
+            return true;
+        } catch {
+            console.log(`Invalid link: ${link}`)
+            return false;
+        }
+    }
 }

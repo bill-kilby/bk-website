@@ -6,6 +6,7 @@ export class PortfolioEntry{
     public readonly technologies : PortfolioTechnology[];
     public readonly thumbnail : string;
     public readonly images : string[];
+    public readonly links : string[];
 
     public constructor(
         title : string,
@@ -13,11 +14,13 @@ export class PortfolioEntry{
         technologies : PortfolioTechnology[],
         thumbnail : string,
         images : string[],
+        links : string[]
     ){
         this.title = title;
         this.description = description;
         this.technologies = technologies;
         this.thumbnail = thumbnail;
         this.images = images;
+        this.links = links;
     }
 }

@@ -1,6 +1,6 @@
-import { PortfolioTechnology } from "../../../../../src/data/contracts/PortfolioTechnology.js";
 import { render, screen } from "@testing-library/react";
-import TechnologyDisplay from "../../../../../src/lib/components/portfolio/TechnologyDisplay/TechnologyDisplay.js";
+import { PortfolioTechnology } from "../../../../../src/data/contracts/PortfolioTechnology.js";
+import TechnologyDisplay from "../../../../../src/lib/components/Portfolio/Display/TechnologyDisplay.js";
 
 test("TechnologyDisplay_RendersATag_PerTechnology", () => {
     // Assemble

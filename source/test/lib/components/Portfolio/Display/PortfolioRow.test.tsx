@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
-import { PortfolioEntry } from "../../../../src/data/contracts/PortfolioEntry.js";
-import { PortfolioTechnology } from "../../../../src/data/contracts/PortfolioTechnology.js";
-import PortfolioRow from "../../../../src/lib/components/portfolio/PortfolioRow.js";
+import { PortfolioEntry } from "../../../../../src/data/contracts/PortfolioEntry.js";
+import { PortfolioTechnology } from "../../../../../src/data/contracts/PortfolioTechnology.js";
+import PortfolioRow from "../../../../../src/lib/components/Portfolio/Display/PortfolioRow.js";
 
 test("PortfolioRow_RendersAnEntry_ForEveryPortfolioEntry", () => {
     // Assemble
@@ -10,7 +10,8 @@ test("PortfolioRow_RendersAnEntry_ForEveryPortfolioEntry", () => {
         "Test Description",
         [PortfolioTechnology.CSharp],
         "TestThumbnail",
-        ["TestImages"]
+        ["TestImages"],
+        ["Test.com"]
     );
 
     const entries = [

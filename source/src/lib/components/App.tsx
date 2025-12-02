@@ -1,10 +1,15 @@
 import '../assets/style.css'
-import Portfolio from './portfolio/Portfolio.js';
+import { PortfolioEntriesProvider } from '../contexts/PortfolioEntriesContext.js';
+import PortfolioDisplay from './Portfolio/Display/PortfolioDisplay.js';
+import PortfolioExpand from './Portfolio/Expand/PortfolioExpand.js';
 
 function App() {
   return (
-    <Portfolio />
+    <PortfolioEntriesProvider>
+      <PortfolioDisplay />
+      <PortfolioExpand />
+    </PortfolioEntriesProvider>
   )
 }
 
-export default App
+export default App;

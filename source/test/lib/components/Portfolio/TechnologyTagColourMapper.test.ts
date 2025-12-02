@@ -1,6 +1,5 @@
-import { PortfolioTechnology } from "../../../../../src/data/contracts/PortfolioTechnology.js";
-import MapTechnologyToColour from "../../../../../src/lib/components/portfolio/TechnologyDisplay/TechnologyTagColourMapper.js";
-
+import { PortfolioTechnology } from "../../../../src/data/contracts/PortfolioTechnology.js";
+import MapTechnologyToColour from "../../../../src/lib/components/Portfolio/TechnologyTagColourMapper.js";
 
 test("MapTechnologyToColour_ForValidTechnology_ReturnsColour", () => {
     // Assemble
