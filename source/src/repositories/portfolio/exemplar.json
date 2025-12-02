@@ -7,5 +7,8 @@
     "thumbnail": "exemplar_image.png",
     "images":[
         "exemplar_image.png"
+    ],
+    "links":[
+        "https://www.google.com"
     ]
 }

@@ -12,7 +12,8 @@ export class PortfolioEntryReader implements DataReader<PortfolioEntry>{
             schema.description,
             this.toDomain(schema.technologies),
             schema.thumbnail,
-            schema.images
+            schema.images,
+            schema.links
         );
     }
 
