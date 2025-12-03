@@ -8,6 +8,8 @@ type PortfolioYearProps = {
 
 
 function PortfolioYear({ year, entries } : PortfolioYearProps){
+    if (year === "2020") year = "<2020";
+    
     return (
         <div>
             <div className="w-full hfit py-4 text-5xl font-bold text-white underline text-center">
