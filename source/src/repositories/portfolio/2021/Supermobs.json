@@ -1,0 +1,14 @@
+{
+    "title": "Supermobs",
+    "description": "One of my first Marketplace projects, this was a basic addon which allowed the user to select from different comic-inspired mob skins. The cast included fan-favorites such as Baconator, Buzz, Nugget, Cowabunga, Dracool, Wolvax, Beaky, and more. It reached around 1000 users and was published through Microsoft.",
+    "tags":[
+        "Microsoft"
+    ],
+    "thumbnail": "supermobs_thumbnail.webp",
+    "images":[
+        "supermobs_image_1.webp"
+    ],
+    "links":[
+        "https://www.minecraft.net/en-us/marketplace/pdp/blocklab-studios/super-mobs/1dba9aeb-ca5e-4e41-ac29-3c4aff87f4e5"
+    ]
+}

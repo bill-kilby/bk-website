@@ -1,0 +1,16 @@
+{
+    "title": "Sky Soup Survival",
+    "description": "A small addon in which the players were to survive within floating islands designed around soup-bowls. Each island had a particular feature, which could aid the player or could cause the player harm. There was also a central island where players could speak with inhabitants, complete quests, and eventually gain enough resources to buy a 'soup-copter', which allowed them to get to and from islands quicker, and safer. Reached around 400 users, and was published through Microsoft.",
+    "tags":[
+        "Freelancing", "Java", "Microsoft", "BlockBench"
+    ],
+    "thumbnail": "sky_soup_survival_thumbnail.webp",
+    "images":[
+        "sky_soup_survival_image_1.webp",
+        "sky_soup_survival_image_2.webp",
+        "sky_soup_survival_image_3.webp"
+    ],
+    "links":[
+        "https://www.minecraft.net/en-us/marketplace/pdp/blocklab-studios/sky-soup-survival/ef241300-f08f-4668-9d2a-d88b9826e126"
+    ]
+}

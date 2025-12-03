@@ -1,0 +1,18 @@
+{
+    "title": "Curse of Titan Peaks",
+    "description": "The largest addon that my team made, with over 10+ hours of content and a full storyline with varying difficulty selection. Voice-actors and composers were commissioned, and the rest was done in-team. During the game, the player would land on the beaches of 'Titan Peaks', and fight their way to the final boss, while discovering why the city was lost in time. Reached around 500 users, and was published through Microsoft.",
+    "tags":[
+        "Freelancing", "Java", "Microsoft", "BlockBench"
+    ],
+    "thumbnail": "curse_of_titan_peaks_thumbnail.webp",
+    "images":[
+        "curse_of_titan_peaks_image_1.webp",
+        "curse_of_titan_peaks_image_2.webp",
+        "curse_of_titan_peaks_image_3.webp",
+        "curse_of_titan_peaks_image_4.webp"
+    ],
+    "links":[
+        "https://www.minecraft.net/en-us/marketplace/pdp?id=b805ba85-d485-435b-afa3-661692e2edae",
+        "https://www.youtube.com/watch?v=d23_nFy2vp4"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "title": "Ultimate Resort",
+    "description": "An addon where the player was able to explore the 'Ultimate Resort', which included minigames such as bowling, jetskiing, and more. The players could race around the island in a mutliplayer fashion, with the fastest times being recorded. Unknown amount of users reached as this was a purely contractual freelance project, but was published through Microsoft.",
+    "tags":[
+        "Freelancing", "Java", "Microsoft"
+    ],
+    "thumbnail": "ultimate_resort_thumbnail.webp",
+    "images":[
+        "ultimate_resort_image_1.webp",
+        "ultimate_resort_image_2.webp",
+        "ultimate_resort_image_3.webp",
+        "ultimate_resort_image_4.webp"
+    ],
+    "links":[
+        "https://www.minecraft.net/en-us/marketplace/pdp/sapphire-studios/ultimate-resort/183aff8b-1b9f-466d-a5e9-562ce893cbf0"
+    ]
+}
