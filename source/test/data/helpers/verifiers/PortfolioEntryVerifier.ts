@@ -47,6 +47,9 @@ export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema
 
     private validTechnology(technology : string) : boolean{
         switch (technology){
+            case "Unity":
+            case "Python":
+            case "MagicaVoxel":
             case "C#":
                 return true;
             default:

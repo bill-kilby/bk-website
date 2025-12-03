@@ -3,6 +3,10 @@ import { PortfolioTechnology } from "../../../data/contracts/PortfolioTechnology
 function MapTechnologyToColour(technology : PortfolioTechnology) : string {
 
     switch (technology){
+        // TODO: Add proper colours when styling is added.
+        case PortfolioTechnology.MagicaVoxel:
+        case PortfolioTechnology.Python:
+        case PortfolioTechnology.Unity:
         case PortfolioTechnology.CSharp:
             return "#ff12ff";
         default:
