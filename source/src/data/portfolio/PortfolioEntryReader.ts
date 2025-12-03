@@ -1,6 +1,6 @@
 import type { DataReader } from "../common/DataReader.js";
 import { PortfolioEntry } from "../contracts/PortfolioEntry.js";
-import type { PortfolioTechnology } from "../contracts/PortfolioTechnology.js";
+import type { PortfolioTag } from "../contracts/PortfolioTag.js";
 import type { PortfolioEntrySchema } from "./schemas/PortfolioEntrySchema.js";
 
 export class PortfolioEntryReader implements DataReader<PortfolioEntry>{
@@ -10,15 +10,15 @@ export class PortfolioEntryReader implements DataReader<PortfolioEntry>{
         return new PortfolioEntry(
             schema.title,
             schema.description,
-            this.toDomain(schema.technologies),
+            this.toDomain(schema.tags),
             schema.thumbnail,
             schema.images,
             schema.links
         );
     }
 
-    private toDomain(techs: string[]) : PortfolioTechnology[] {
-        return techs.map(v => v as PortfolioTechnology);
+    private toDomain(tags: string[]) : PortfolioTag[] {
+        return tags.map(v => v as PortfolioTag);
     }
 
     private readJson(json: string): PortfolioEntrySchema {

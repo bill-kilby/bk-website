@@ -1,16 +1,16 @@
-import type { PortfolioTechnology } from "../../../../../data/contracts/PortfolioTechnology.js"
-import TechnologyTag from "../../TechnologyTag.js";
+import { PortfolioTag } from "../../../../../data/contracts/PortfolioTag.js";
+import PortfolioTagDisplay from "../../PortfolioTagDisplay.js";
 
 type EntryExpandTagsProps = {
-    technologies: PortfolioTechnology[];
+    tags: PortfolioTag[];
 };
 
-function EntryExpandTags( { technologies } : EntryExpandTagsProps){
+function EntryExpandTags( { tags } : EntryExpandTagsProps){
     return (
         <div className="w-full flex flex-wrap justify-evenly gap-4 p-2 bg-slate-900 rounded-3xl  my-1">
             {
-                technologies.map((technology, index) => (
-                    <TechnologyTag key={index} technology={technology} />
+                tags.map((tag, index) => (
+                    <PortfolioTagDisplay key={index} tag={tag} />
                 ))
             }
         </div>

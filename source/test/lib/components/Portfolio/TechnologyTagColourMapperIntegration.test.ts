@@ -1,15 +1,15 @@
-import { PortfolioTechnology } from "../../../../src/data/contracts/PortfolioTechnology.js";
-import MapTechnologyToColour from "../../../../src/lib/components/Portfolio/TechnologyTagColourMapper.js";
+import { PortfolioTag } from "../../../../src/data/contracts/PortfolioTag.js";
+import MapPortfolioTagToColour from "../../../../src/lib/components/Portfolio/PortfolioTagColourMapper.js";
 
-const technologies = Object.values(PortfolioTechnology);
+const tags = Object.values(PortfolioTag);
 
-test.each(technologies)(
-    "Ensure_TechnologyHasMappedColour_%s",
-    async (technology) => {
+test.each(tags)(
+    "Ensure_TagHasMappedColour_%s",
+    async (tag) => {
     // Assemble
 
     // Act
-    let result = MapTechnologyToColour(technology);
+    let result = MapPortfolioTagToColour(tag);
 
     // Assert
     expect(result).not.toBeNull();

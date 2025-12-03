@@ -1,5 +1,5 @@
 import type { PortfolioEntry } from "../../../../data/contracts/PortfolioEntry.js";
-import TechnologyDisplay from "./TechnologyDisplay.js";
+import EntryTagDisplay from "./EntryTagDisplay.js";
 
 type EntryDisplayProps = {
     entry : PortfolioEntry;
@@ -25,7 +25,7 @@ function EntryDisplay({ entry } : EntryDisplayProps) {
                 {entry!.title}
             </div>
 
-            <TechnologyDisplay technologies={entry!.technologies} />
+            <EntryTagDisplay tags={entry!.tags} />
         </button>
     )
 }

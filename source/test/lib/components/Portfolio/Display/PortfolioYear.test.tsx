@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { PortfolioEntry } from "../../../../../src/data/contracts/PortfolioEntry.js";
-import { PortfolioTechnology } from "../../../../../src/data/contracts/PortfolioTechnology.js";
 import PortfolioYear from "../../../../../src/lib/components/Portfolio/Display/PortfolioYear.js";
+import { PortfolioTag } from "../../../../../src/data/contracts/PortfolioTag.js";
 
 test("PortfolioYear_RendersYear_AndEntries", () => {
     // Assemble
@@ -9,7 +9,7 @@ test("PortfolioYear_RendersYear_AndEntries", () => {
     const entry = new PortfolioEntry(
         "Test Title",
         "Test Description",
-        [PortfolioTechnology.CSharp],
+        [PortfolioTag.CSharp],
         "TestThumbnail",
         ["TestImages"],
         ["Test.com"]

@@ -1,7 +1,7 @@
 {
     "title": "ExemplarPortfolioEntryTitle",
     "description": "ExemplarPortfolioEntryDescription",
-    "technologies":[
+    "tags":[
         "C#"
     ],
     "thumbnail": "exemplar_image.png",

@@ -25,7 +25,7 @@ function EntryExpand({ entry } : EntryExpandProps){
 
             <div className="w-full h-fit relative lg:absolute lg:bottom-0 lg:left-0 p-4">
                 <EntryExpandLinks links={entry.links} />
-                <EntryExpandTags technologies={entry.technologies} />
+                <EntryExpandTags tags={entry.tags} />
             </div>
         </div>
     )
