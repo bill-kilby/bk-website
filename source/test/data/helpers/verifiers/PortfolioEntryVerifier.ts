@@ -2,9 +2,11 @@ import { promises as fs } from "fs";
 import type { PortfolioEntrySchema } from "../../../../src/data/portfolio/schemas/PortfolioEntrySchema.js";
 import type { DataVerifier } from "../abstractions/DataVerifier.js";
 import { join } from "path";
+import { PortfolioTag } from "../../../../src/data/contracts/PortfolioTag.js";
 
 export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema>{
     private basePath = join(process.cwd(), "public", "images");
+    private validTags = Object.values(PortfolioTag);
 
     public async verify(value: PortfolioEntrySchema): Promise<boolean> {
         return this.verifyTags(value.tags)
@@ -46,16 +48,9 @@ export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema
     }
 
     private validTag(tag : string) : boolean{
-        switch (tag){
-            case "Unity":
-            case "Python":
-            case "MagicaVoxel":
-            case "C#":
-                return true;
-            default:
-                console.log(`Tag does not exist: ${tag}. Needs to be set up here and added to the PortfolioTag enumerable.`);
-                return false;
-        }
+        const result = this.validTags.includes(tag as PortfolioTag);
+        if (!result) console.log(`Tag does not exist: ${tag}. Needs to be set up here and added to the PortfolioTag enumerable.`);
+        return result;
     }
 
     private verifyLinks(links: string[]) : boolean{
