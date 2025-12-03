@@ -1,0 +1,12 @@
+{
+    "title": "Combat Simulator",
+    "description": "One of my first scripts, it was a basic program that allowed players to input their team and fight against one another. The fighters were chosen based on the statistics they entered, and players had a limited amount of points to spend on their fighters, as an attempt to balance it. Not the most complex project but one I was proud of given my limited experience at the time.",
+    "technologies":[
+        "Python"
+    ],
+    "thumbnail": "combat_simulator_thumbnail.webp",
+    "images":[
+        "combat_simulator_image_1.webp"
+    ],
+    "links":[]
+}
