@@ -2,7 +2,7 @@
     "title": "Ant Keeping Simulator",
     "description": "One of my first larger projects, this was a game built in Unity where the player had to keep care of an ant colony. The game was never finished, with just the ant colony simulation happening, but it was a cool project which I learnt a lot off of nonetheless. It was also my first venture into 3D modelling, in which I used MagicaVoxel to create the models.",
     "tags":[
-        "C#", "Unity", "MagicaVoxel"
+        "Personal", "C#", "Unity", "MagicaVoxel"
     ],
     "thumbnail": "ant_keeping_simulator_thumbnail.webp",
     "images":[
