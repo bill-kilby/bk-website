@@ -1,10 +1,10 @@
-import { PortfolioTechnology } from "../../../src/data/contracts/PortfolioTechnology.js";
+import { PortfolioTag } from "../../../src/data/contracts/PortfolioTag.js";
 import { PortfolioEntryReader } from "../../../src/data/portfolio/PortfolioEntryReader.js";
 
 const response = JSON.stringify({
         title: "TestTitle",
         description: "TestDescription",
-        technologies:[
+        tags:[
             "C#"
         ],
         thumbnail: "TestThumbnail",
@@ -27,9 +27,9 @@ test("Read_GivenValidData_ReturnsExpectedObject", () => {
     expect(result.description).toBe("TestDescription");
     expect(result.thumbnail).toBe("TestThumbnail");
 
-    expect(result.technologies).not.toBeNull();
-    expect(result.technologies.length).toBe(1);
-    expect(result.technologies[0]).toBe(PortfolioTechnology.CSharp);
+    expect(result.tags).not.toBeNull();
+    expect(result.tags.length).toBe(1);
+    expect(result.tags[0]).toBe(PortfolioTag.CSharp);
     
     expect(result.images).not.toBeNull();
     expect(result.images.length).toBe(1);

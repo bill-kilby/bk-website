@@ -1,12 +1,12 @@
-import { PortfolioTechnology } from "../../../../src/data/contracts/PortfolioTechnology.js";
-import MapTechnologyToColour from "../../../../src/lib/components/Portfolio/TechnologyTagColourMapper.js";
+import { PortfolioTag } from "../../../../src/data/contracts/PortfolioTag.js";
+import MapPortfolioTagToColour from "../../../../src/lib/components/Portfolio/PortfolioTagColourMapper.js";
 
-test("MapTechnologyToColour_ForValidTechnology_ReturnsColour", () => {
+test("MapTagToColour_ForValidTag_ReturnsColour", () => {
     // Assemble
-    const technology = PortfolioTechnology.CSharp;
+    const tag = PortfolioTag.CSharp;
 
     // Act
-    let result = MapTechnologyToColour(technology);
+    let result = MapPortfolioTagToColour(tag);
 
     // Assert
     expect(result).not.toBeNull();

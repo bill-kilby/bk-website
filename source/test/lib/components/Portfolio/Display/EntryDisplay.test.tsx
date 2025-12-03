@@ -1,14 +1,14 @@
 import { render, screen } from "@testing-library/react";
 import { PortfolioEntry } from "../../../../../src/data/contracts/PortfolioEntry.js";
-import { PortfolioTechnology } from "../../../../../src/data/contracts/PortfolioTechnology.js";
 import EntryDisplay from "../../../../../src/lib/components/Portfolio/Display/EntryDisplay.js";
+import { PortfolioTag } from "../../../../../src/data/contracts/PortfolioTag.js";
 
 test("EntryDisplay_RendersRelevantData", () => {
     // Assemble
     const entry = new PortfolioEntry(
         "Test Title",
         "Test Description",
-        [PortfolioTechnology.CSharp],
+        [PortfolioTag.CSharp],
         "TestThumbnail",
         ["TestImages"],
         ["Test.com"]
@@ -25,5 +25,5 @@ test("EntryDisplay_RendersRelevantData", () => {
     const img = screen.getByRole("img");
     expect(img).toHaveAttribute("src", expectedImagePath);
 
-    expect(screen.getByText(PortfolioTechnology.CSharp)).toBeInTheDocument();
+    expect(screen.getByText(PortfolioTag.CSharp)).toBeInTheDocument();
 });

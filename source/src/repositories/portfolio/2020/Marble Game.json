@@ -1,7 +1,7 @@
 {
     "title": "Marble Game",
     "description": "One of the first games that I made in Unity, this was inspired by the mobile games at the time where you could rotate and skew your phone to move a marble. It contained features such as fans, ball splitters, and more. The goal was to guide the marble to the end of the level without smashing it (which would happen if it hit a wall too hard). It was never finished, but a fun project for me to start learning through a more complex project. The project has now been long lost with the only surviving footage being on an old google account.",
-    "technologies":[
+    "tags":[
         "C#", "Unity"
     ],
     "thumbnail": "marble_game_thumbnail.webp",

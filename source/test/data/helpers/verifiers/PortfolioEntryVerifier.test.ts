@@ -1,22 +1,22 @@
-import { PortfolioTechnology } from "../../../../src/data/contracts/PortfolioTechnology.js";
 import { PortfolioEntryVerifier } from "./PortfolioEntryVerifier.js";
 import { PortfolioEntrySchema } from "../../../../src/data/portfolio/schemas/PortfolioEntrySchema.js";
+import { PortfolioTag } from "../../../../src/data/contracts/PortfolioTag.js";
 
 const verifier = new PortfolioEntryVerifier();
 
-const techs: string[] = [];
-for (const tech of Object.values(PortfolioTechnology)) {
-    techs.push(tech);
+const tags: string[] = [];
+for (const tag of Object.values(PortfolioTag)) {
+    tags.push(tag);
 }
 
-test.each(techs)(
-    "Verify_GivenValidData_ReturnsTrue_ForTech%s",
-    async (tech) => {
+test.each(tags)(
+    "Verify_GivenValidData_ReturnsTrue_ForTag%s",
+    async (tag) => {
         // Assemble
         let input = new PortfolioEntrySchema(
             "TestTitle",
             "TestDescription",
-            [tech],
+            [tag],
             "exemplar_image.png",
             ["exemplar_image.png"],
             ["https://www.google.com"]
@@ -66,12 +66,12 @@ test("Verify_GivenInvalidImages_ReturnsFalse", async () => {
     expect(result).toBe(false);
 });
 
-test("Verify_GivenInvalidTechnology_ReturnsFalse", async () => {
+test("Verify_GivenInvalidTag_ReturnsFalse", async () => {
     // Assemble
     let input = new PortfolioEntrySchema(
         "TestTitle",
         "TestDescription",
-        ["InvalidTechnology"],
+        ["InvalidTag"],
         "exemplar_image.png",
         [],
         ["https://www.google.com"]

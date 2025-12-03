@@ -1,4 +1,4 @@
-export enum PortfolioTechnology{
+export enum PortfolioTag{
     CSharp = "C#",
     Unity = "Unity",
     Python = "Python",

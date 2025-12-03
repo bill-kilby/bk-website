@@ -7,7 +7,7 @@ export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema
     private basePath = join(process.cwd(), "public", "images");
 
     public async verify(value: PortfolioEntrySchema): Promise<boolean> {
-        return this.verifyTechnologies(value.technologies)
+        return this.verifyTags(value.tags)
             && this.verifyLinks(value.links)
             && await this.imageExists(value.thumbnail)
             && await this.verifyImages(value.images);
@@ -41,19 +41,19 @@ export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema
         }
     }
 
-    private verifyTechnologies(technologies: string[]): boolean {
-        return technologies.every(technology => this.validTechnology(technology));
+    private verifyTags(tags: string[]): boolean {
+        return tags.every(tag => this.validTag(tag));
     }
 
-    private validTechnology(technology : string) : boolean{
-        switch (technology){
+    private validTag(tag : string) : boolean{
+        switch (tag){
             case "Unity":
             case "Python":
             case "MagicaVoxel":
             case "C#":
                 return true;
             default:
-                console.log(`Technology does not exist: ${technology}.`);
+                console.log(`Tag does not exist: ${tag}. Needs to be set up here and added to the PortfolioTag enumerable.`);
                 return false;
         }
     }

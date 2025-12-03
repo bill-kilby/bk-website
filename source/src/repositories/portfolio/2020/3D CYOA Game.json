@@ -1,7 +1,7 @@
 {
     "title": "3D CYOA Game",
     "description": "A game I was inspired to build in Unity after watching Bandersnatch, a Netflix choose-your-own-adventure film. It had multiple branching storylines and endings - it the first project where I made all the assets myself. Ultimately never completed, but was shared between a few friends who playtested and gave me feedback. It was a very fun project which I would love to revisit in the future.",
-    "technologies":[
+    "tags":[
         "C#", "Unity", "MagicaVoxel"
     ],
     "thumbnail": "3d_cyoa_game_thumbnail.webp",

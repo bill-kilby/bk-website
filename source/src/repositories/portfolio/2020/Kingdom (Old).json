@@ -1,7 +1,7 @@
 {
     "title": "Kingdom (Old)",
     "description": "One of my favorite projects to date. Created when I was 14, it was an inefficient Python script that generated a full world, and simulated Kingdoms on top of it. Kingdoms would expand and conquer depending on the tiles that they owned and the diplomatic relations they had with other kingdoms. An interesting problem with the project was rivers - I didn't do pathfinding initially because I thought it would be harder, so I instead tried to draw straight lines between bodies of water using Bresenham's line algorithm; to this day it was still one of the biggest headaches I've had in programming. I adored this project and have 'remastered' it a fair few times since.",
-    "technologies":[
+    "tags":[
         "Python"
     ],
     "thumbnail": "kingdom_old_thumbnail.webp",

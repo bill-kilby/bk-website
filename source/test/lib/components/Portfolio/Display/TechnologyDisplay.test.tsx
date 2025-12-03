@@ -1,19 +1,19 @@
 import { render, screen } from "@testing-library/react";
-import { PortfolioTechnology } from "../../../../../src/data/contracts/PortfolioTechnology.js";
-import TechnologyDisplay from "../../../../../src/lib/components/Portfolio/Display/TechnologyDisplay.js";
+import { PortfolioTag } from "../../../../../src/data/contracts/PortfolioTag.js";
+import EntryTagDisplay from "../../../../../src/lib/components/Portfolio/Display/EntryTagDisplay.js";
 
-test("TechnologyDisplay_RendersATag_PerTechnology", () => {
+test("TagDisplay_RendersATag_PerTag", () => {
     // Assemble
-    const technologies = [
-        PortfolioTechnology.CSharp,
-        PortfolioTechnology.CSharp,
-        PortfolioTechnology.CSharp,
+    const tags = [
+        PortfolioTag.CSharp,
+        PortfolioTag.CSharp,
+        PortfolioTag.CSharp,
     ]
 
     // Act
-    render(<TechnologyDisplay technologies={technologies} />);
+    render(<EntryTagDisplay tags={tags} />);
 
     // Assert
-    const tags = screen.getAllByText(PortfolioTechnology.CSharp);
-    expect(tags).toHaveLength(3);
+    const renderedTags = screen.getAllByText(PortfolioTag.CSharp);
+    expect(renderedTags).toHaveLength(3);
 });

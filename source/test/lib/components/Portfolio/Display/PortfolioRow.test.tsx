@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { PortfolioEntry } from "../../../../../src/data/contracts/PortfolioEntry.js";
-import { PortfolioTechnology } from "../../../../../src/data/contracts/PortfolioTechnology.js";
+import { PortfolioTag } from "../../../../../src/data/contracts/PortfolioTag.js";
 import PortfolioRow from "../../../../../src/lib/components/Portfolio/Display/PortfolioRow.js";
 
 test("PortfolioRow_RendersAnEntry_ForEveryPortfolioEntry", () => {
@@ -8,7 +8,7 @@ test("PortfolioRow_RendersAnEntry_ForEveryPortfolioEntry", () => {
     const entry = new PortfolioEntry(
         "Test Title",
         "Test Description",
-        [PortfolioTechnology.CSharp],
+        [PortfolioTag.CSharp],
         "TestThumbnail",
         ["TestImages"],
         ["Test.com"]
