@@ -19,7 +19,9 @@ export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema
     }
 
     private verifyImageCount(images: string[]) : boolean {
-        return images.length <= 3;
+        const result = images.length <= 3;
+        if (!result) console.log(`There are not <= 3 images: ${images.length} found instead.`);
+        return result;
     }
 
     private async verifyImagesExist(images: string[]) : Promise<boolean> {
@@ -48,6 +50,7 @@ export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema
             case "C#":
                 return true;
             default:
+                console.log(`Technology does not exist: ${technology}.`);
                 return false;
         }
     }
