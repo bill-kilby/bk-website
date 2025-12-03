@@ -2,7 +2,10 @@ import { PortfolioTag } from "../../../data/contracts/PortfolioTag.js";
 
 function MapPortfolioTagToColour(tag : PortfolioTag) : string {
     switch (tag){
-        // TODO: Add proper colours when styling is added.
+        // TODO: Add proper colours when styling is added.#
+        case PortfolioTag.Personal:
+        case PortfolioTag.University:
+        case PortfolioTag.Work:
         case PortfolioTag.MagicaVoxel:
         case PortfolioTag.Python:
         case PortfolioTag.Unity:
