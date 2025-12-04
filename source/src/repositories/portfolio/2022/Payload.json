@@ -1,0 +1,15 @@
+{
+    "title": "Payload",
+    "description": "ExemplarPortfolioEntryDescription",
+    "tags":[
+        "Freelancing", "Java", "Microsoft"
+    ],
+    "thumbnail": "payload_thumbnail.webp",
+    "images":[
+        "payload_thumbnail.webp"
+    ],
+    "links":[
+        "https://www.minecraft.net/en-us/marketplace/pdp?id=9a0fc792-16d0-4bcc-8eb8-b6dc6da5e4c7",
+        "https://www.youtube.com/watch?v=E0nzWeUfV9o"
+    ]
+}

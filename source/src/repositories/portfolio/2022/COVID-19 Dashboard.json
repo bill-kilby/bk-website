@@ -1,0 +1,12 @@
+{
+    "title": "COVID-19 Dashboard",
+    "description": "ExemplarPortfolioEntryDescription",
+    "tags":[
+        "University", "Python", "Flask"
+    ],
+    "thumbnail": "covid_19_dashboard_thumbnail.webp",
+    "images":[
+        "exemplar_image.webp"
+    ],
+    "links":[]
+}

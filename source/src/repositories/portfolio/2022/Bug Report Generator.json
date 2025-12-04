@@ -1,0 +1,12 @@
+{
+    "title": "Bug Report Generator",
+    "description": "ExemplarPortfolioEntryDescription",
+    "tags":[
+        "Personal", "Python"
+    ],
+    "thumbnail": "bug_report_generator.webp",
+    "images":[
+        "exemplar_image.webp"
+    ],
+    "links":[]
+}
