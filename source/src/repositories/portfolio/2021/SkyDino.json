@@ -1,0 +1,16 @@
+{
+    "title": "SkyDino",
+    "description": "The first project where I was the lead developer. An educational-focused piece of content, the player was able to raise and breed different dinosaurs, learning about their diet and behaviour as they went. They could also call in airdrops, buy new eggs, and breed dinosaurs to create what they wished. There was a central hub with educational information, such a library and a scientist that could be spoken to for more information. Reached around an estimated 3000 users, and was published through Microsoft.",
+    "tags":[
+        "Freelancing", "Java", "Microsoft"
+    ],
+    "thumbnail": "skydino_thumbnail.webp",
+    "images":[
+        "skydino_image_1.webp",
+        "skydino_image_2.webp",
+        "skydino_image_3.webp"
+    ],
+    "links":[
+        "https://www.minecraft.net/en-us/marketplace/pdp/sapphire-studios/skydino/92a4a246-d104-459f-9124-e7b645f9b42d"
+    ]
+}

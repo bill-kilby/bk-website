@@ -54,7 +54,6 @@ export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema
     }
 
     private verifyLinks(links: string[]) : boolean{
-        console.log(links);
         return links.every(link => this.validLink(link));
     }
 

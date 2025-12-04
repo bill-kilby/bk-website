@@ -1,0 +1,17 @@
+{
+    "title": "Dynamite Valley",
+    "description": "A western-themed addon in which the player explores a mining-village and helps out the inhabitants. There was a currency system in which the user can trade mined materials for currency, using that currency to buy different types of dynamite which will in-turn help with their mining efforts. There were different sized types of dynamites, with some only destroying a small amount of content, whereas others could remove towns from the map. Reached around 400 users, and published through Microsoft.",
+    "tags":[
+        "Freelancing", "Java", "Microsoft", "Blockbench"
+    ],
+    "thumbnail": "dynamite_valley_thumbnail.webp",
+    "images":[
+        "dynamite_valley_image_1.webp",
+        "dynamite_valley_image_2.webp",
+        "dynamite_valley_image_3.webp"
+    ],
+    "links":[
+        "https://www.minecraft.net/en-us/marketplace/pdp/blocklab-studios/dynamite-valley/18d8569e-ce63-4cf1-b2da-3ad43a0eb17a",
+        "https://www.youtube.com/watch?v=fdOUqiT6hvI"
+    ]
+}

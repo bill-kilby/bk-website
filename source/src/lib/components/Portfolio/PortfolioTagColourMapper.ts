@@ -9,6 +9,10 @@ function MapPortfolioTagToColour(tag : PortfolioTag) : string {
         case PortfolioTag.MagicaVoxel:
         case PortfolioTag.Python:
         case PortfolioTag.Unity:
+        case PortfolioTag.Java:
+        case PortfolioTag.Microsoft:
+        case PortfolioTag.Freelancing:
+        case PortfolioTag.Blockbench:
         case PortfolioTag.CSharp:
             return "#ff12ff";
         default:

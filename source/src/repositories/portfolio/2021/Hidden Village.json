@@ -1,0 +1,16 @@
+{
+    "title": "Hidden Village",
+    "description": "The first project that I created solely by myself. In the content, the user could explore an ancient Hidden Village, speak to the inhabitants, explore wide dungeons and other easter eggs. The user could then choose to stay with the village, upgrading it, or head off themselves to start their own village. Reached around 3000 users, and was published through Microsoft.",
+    "tags":[
+        "Freelancing", "Java", "Microsoft"
+    ],
+    "thumbnail": "hidden_village_thumbnail.webp",
+    "images":[
+        "hidden_village_image_1.webp",
+        "hidden_village_image_2.webp",
+        "hidden_village_image_3.webp"
+    ],
+    "links":[
+        "https://www.bedrockexplorer.com/@btwn-creations/hidden-village"
+    ]
+}
