@@ -17,8 +17,8 @@ test.each(tags)(
             "TestTitle",
             "TestDescription",
             [tag],
-            "exemplar_image.png",
-            ["exemplar_image.png"],
+            "exemplar_image.webp",
+            ["exemplar_image.webp"],
             ["https://www.google.com"]
         );
 
@@ -54,7 +54,7 @@ test("Verify_GivenInvalidImages_ReturnsFalse", async () => {
         "TestTitle",
         "TestDescription",
         [],
-        "exemplar_image.png",
+        "exemplar_image.webp",
         ["InvalidImage"],
         ["https://www.google.com"]
     )
@@ -72,7 +72,7 @@ test("Verify_GivenInvalidTag_ReturnsFalse", async () => {
         "TestTitle",
         "TestDescription",
         ["InvalidTag"],
-        "exemplar_image.png",
+        "exemplar_image.webp",
         [],
         ["https://www.google.com"]
     )
@@ -90,12 +90,12 @@ test("Verify_GivenMoreThan3Images_ReturnsFalse", async () => {
         "TestTitle",
         "TestDescription",
         [],
-        "exemplar_image.png",
+        "exemplar_image.webp",
         [
-            "exemplar_image.png",
-            "exemplar_image.png",
-            "exemplar_image.png",
-            "exemplar_image.png"
+            "exemplar_image.webp",
+            "exemplar_image.webp",
+            "exemplar_image.webp",
+            "exemplar_image.webp"
         ],
         ["https://www.google.com"]
     )
@@ -113,7 +113,7 @@ test("Verify_GivenInvalidLink_ReturnsFalse", async () => {
         "TestTitle",
         "TestDescription",
         [],
-        "exemplar_image.png",
+        "exemplar_image.webp",
         [],
         ["some.invalid.link"]
     )
