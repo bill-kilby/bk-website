@@ -1,0 +1,12 @@
+{
+    "title": "Infection Simulator",
+    "description": "A Java project which originally started off as an RPG, but turned into an infection simulator over time. Realistic bodies would be generated following human conventions (i.e. bicep connects to arm, which connects to shoulders, etc.), and then an infection would be ran through the body and it would simulate the response. It was not very realistic, but a fun project and I learnt a great deal about composition and inheritence from it .",
+    "tags":[
+        "Personal", "Java"
+    ],
+    "thumbnail": "infection_simulator_thumbnail.webp",
+    "images":[
+        "infection_simulator_image_1.webp"
+    ],
+    "links":[]
+}

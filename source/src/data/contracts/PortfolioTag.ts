@@ -12,6 +12,12 @@ export enum PortfolioTag{
     MagicaVoxel = "MagicaVoxel",
     Java = "Java",
     Blockbench = "Blockbench",
+    Flask = "Flask",
+    MySQL = "MySQL",
+    Haskell = "Haskell",
+    Prolog = "Prolog",
+    Docker = "Docker",
+    HTML = "HTML",
 
     // Organizations
     Microsoft = "Microsoft"

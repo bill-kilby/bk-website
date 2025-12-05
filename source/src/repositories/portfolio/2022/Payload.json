@@ -1,0 +1,17 @@
+{
+    "title": "Payload",
+    "description": "Payload was an awesome project - a ton of talented people worked on this project, with amazing models, sounds, animations and game design coming together to create a unique and fun experience. This was reflected by Microsoft's choice to put the content in the 'Hero' slot, a slot that is pushed to all users to access the marketplace that week. An incredibly fun project that I am proud to be a part of!",
+    "tags":[
+        "Freelancing", "Java", "Microsoft"
+    ],
+    "thumbnail": "payload_thumbnail.webp",
+    "images":[
+        "payload_image_1.webp",
+        "payload_image_2.webp",
+        "payload_image_3.webp"
+    ],
+    "links":[
+        "https://www.minecraft.net/en-us/marketplace/pdp?id=9a0fc792-16d0-4bcc-8eb8-b6dc6da5e4c7",
+        "https://www.youtube.com/watch?v=E0nzWeUfV9o"
+    ]
+}

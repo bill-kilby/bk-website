@@ -1,0 +1,16 @@
+{
+    "title": "Haunted Highschool",
+    "description": "One of the first projects I was a core developer in, this was a survival spawn which had multiple minigames for the player. They could also choose to explore the haunted highschool where there were different enemies and jumpscares. My biggest contribution to this project was the arena in the football pitch; the player could choose to fight against increasingly-difficult waves of enemies, trying to get the best high-score.",
+    "tags":[
+        "Freelancing", "Java", "Microsoft"
+    ],
+    "thumbnail": "haunted_highschool_thumbnail.webp",
+    "images":[
+        "haunted_highschool_image_1.webp",
+        "haunted_highschool_image_2.webp",
+        "haunted_highschool_image_3.webp"
+    ],
+    "links":[
+        "https://www.minecraft.net/en-us/marketplace/pdp/sapphire-studios/haunted-high-school/37242cb1-df9a-4afc-b4ae-a0476762b7e5"
+    ]
+}
