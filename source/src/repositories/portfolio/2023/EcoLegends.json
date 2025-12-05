@@ -1,0 +1,13 @@
+{
+    "title": "EcoLegends",
+    "description": "This project was completed by a group of 5 people - I focused on the server side of things, implementing the websockets, error handling and more. The project was inspired by Pokemon Go and environmental causes. Players collected and upgraded eco-friendly items, and could choose to use these items to combat eachother, gaining coins which could be used to purchase or upgrade new items. I operated as group lead, running and organising the Scrum meetings and project.",
+    "tags":[
+        "University", "Python", "JavaScript", "Django"
+    ],
+    "thumbnail": "ecolegends_thumbnail.webp",
+    "images":[
+        "ecolegends_image_1.webp",
+        "ecolegends_image_2.webp"
+    ],
+    "links":[]
+}

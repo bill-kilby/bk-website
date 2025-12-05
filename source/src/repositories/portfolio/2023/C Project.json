@@ -1,0 +1,12 @@
+{
+    "title": "C Project",
+    "description": "A University project where multiple different tasks had to be implemented in various C languages. One of the harder ones was Beggar-Your-Neighbour, as the memory manipulation could have caused race-conditions, so programming around this was an interesting challenge. We also had to do certain tasks such as riffle shuffling in-place, piglating translation, and more. Valgrind was used to scan and check for any potential memory leaks.",
+    "tags":[
+        "University", "C", "C#", "Valgrind"
+    ],
+    "thumbnail": "c_project_thumbnail.webp",
+    "images":[
+        "c_project_image_1.webp.webp"
+    ],
+    "links":[]
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Pathfinding Project",
+    "description": "A University project in which multiple pathfinding algorithms had to be implemented on mazes of varying sizes. The algorithms included Breadth First Search, Depth First Search, Dijksta and A*. It was a fun project as I had done these algorithms before on other personal projects, and seeing them in action on mazes was a cool experience. The mazes went from very 'small' to 'huge', which meant the specific implementations had to be optimised and scalable.",
+    "tags":[
+        "University", "Java"
+    ],
+    "thumbnail": "pathfinding_project_thumbnail.webp",
+    "images":[
+        "pathfinding_project_image_1.webp"
+    ],
+    "links":[]
+}

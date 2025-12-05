@@ -1,0 +1,16 @@
+{
+    "title": "One Chunk Survival",
+    "description": "A freelance project that took about one week to complete , as I worked mostly on the tutorial on the project. Due to it's vertical nature, pathfinding had to be highly optimised, else it would function in a non-optimal way. Interesting workarounds and new behaviours had to be implemented, which presented a unique challenge for the project.",
+    "tags":[
+        "Freelancing", "Java", "Microsoft"
+    ],
+    "thumbnail": "one_chunk_survival_thumbnail.webp",
+    "images":[
+        "one_chunk_survival_image_1.webp",
+        "one_chunk_survival_image_2.webp",
+        "one_chunk_survival_image_3.webp"
+    ],
+    "links":[
+        "https://www.minecraft.net/en-us/marketplace/pdp/sapphire-studios/one-chunk-survival/0d35eba5-60bc-4a73-b0c7-77b2bc3c651b"
+    ]
+}
