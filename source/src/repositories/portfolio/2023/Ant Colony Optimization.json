@@ -1,0 +1,12 @@
+{
+    "title": "Ant Colony Optimisation",
+    "description": "One of the most interesting University projects that I had to complete, this task involved creating an Ant Colony Optimisation script without any packages or libraries. I chose to do it in OOP Python, for its ease and speed. My implementation had multiple variables that could be tinkered, such as colony amount, ant amount, pheromone strength, and more, which was then ran in a gridsearch to find the optimal parameter settings.",
+    "tags":[
+        "University", "Python"
+    ],
+    "thumbnail": "ant_colony_optimisation_thumbnail.webp",
+    "images":[
+        "ant_colony_optimisation_image_1.webp"
+    ],
+    "links":[]
+}

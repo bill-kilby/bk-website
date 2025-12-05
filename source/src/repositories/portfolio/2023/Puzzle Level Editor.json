@@ -1,0 +1,13 @@
+{
+    "title": "Puzzle Level Editor",
+    "description": "Built in the summer of 2023, this project took a couple of weeks and gave the user the ability to create their own puzzle editors, inspired by an old game called Electric Box. The editor would then export these levels into a single string, which could be loaded, edited, and played by other users. The string was inspired by Chess notation, and gave an efficient way of quickly sharing levels to friends and other players.",
+    "tags":[
+        "Personal", "Unity", "C#", "Aseprite"
+    ],
+    "thumbnail": "puzzle_level_editor_thumbnail.webp",
+    "images":[
+        "puzzle_level_editor_image_1.webp",
+        "puzzle_level_editor_image_2.webp"
+    ],
+    "links":[]
+}

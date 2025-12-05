@@ -1,0 +1,12 @@
+{
+    "title": "HTML Clicker",
+    "description": "A project I created in the Spring of 2023. Inspired by a game called 'Universal Paperclips'. In my HTML Clicker, you play as an entrepreneur who builds up business, upgrading workers, advertisement networks and job quality, eventually starting franchises at different stores.",
+    "tags":[
+        "Personal", "HTML", "JavaScript"
+    ],
+    "thumbnail": "html_clicker_thumbnail.webp",
+    "images":[
+        "html_clicker_image_1.webp"
+    ],
+    "links":[]
+}

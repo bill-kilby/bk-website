@@ -1,0 +1,12 @@
+{
+    "title": "Titanic Survivor Classification",
+    "description": "A University project that asked for a machine-learning implementation on a topic of our choice. I chose to use classification to predict your own survival chances by inputting your sex, social status, amount of siblings on board, and more. The model generated through SciKit had a 95% accuracy. It was a fun project, and it was cool testing it with people I knew, and seeing what their (and my own) survival chances would have been.",
+    "tags":[
+        "University", "Python", "Machine Learning"
+    ],
+    "thumbnail": "titanic_survivor_classification_thumbnail.webp",
+    "images":[
+        "titanic_survivor_classification_image_1.webp"
+    ],
+    "links":[]
+}

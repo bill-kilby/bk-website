@@ -1,0 +1,13 @@
+{
+    "title": "OpenGL Engine",
+    "description": "This University project requested that we make an OpenGL engine from scratch, and use it to render a scene in which the City of London is under attack by dinosaurs. We had to implement mesh handling, animations, shaders, and more - with any styling we like. I personally chose a low-poly style, in which a human is running away from a dinosaur. In the background, Trafalgar Square can be scene under attack by other lowpoly dinosaurs.",
+    "tags":[
+        "University", "Python", "OpenGL"
+    ],
+    "thumbnail": "opengl_engine_thumbnail.webp",
+    "images":[
+        "opengl_engine_image_1.webp",
+        "opengl_engine_image_2.webp"
+    ],
+    "links":[]
+}
