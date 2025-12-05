@@ -2,7 +2,7 @@
     "title": "Advent of Code 2023",
     "description": "My second year of the Advent of Code; I managed to complete most of it due to having planned out and prepared. An issue with the last year was running out of time as every day required a lot of linking to the main project - this year, I instead made all of that code beforehand so that all I needed to do was the solution itself. I was very happy with how the 2023 Advent of Code went, and I will likely release it publicly once I have finished up all the days, and formatting the code in a friendly way.",
     "tags":[
-        "Personal", "Python", "ReGex"
+        "Personal", "Python", "RegEx"
     ],
     "thumbnail": "advent_of_code_2023_thumbnail.webp",
     "images":[
