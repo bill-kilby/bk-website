@@ -12,6 +12,12 @@ function MapPortfolioTagToColour(tag : PortfolioTag) : string {
         case PortfolioTag.Java:
         case PortfolioTag.Microsoft:
         case PortfolioTag.Freelancing:
+        case PortfolioTag.Flask:
+        case PortfolioTag.Haskell:
+        case PortfolioTag.MySQL:
+        case PortfolioTag.Prolog:
+        case PortfolioTag.Docker:
+        case PortfolioTag.HTML:
         case PortfolioTag.Blockbench:
         case PortfolioTag.CSharp:
             return "#ff12ff";
