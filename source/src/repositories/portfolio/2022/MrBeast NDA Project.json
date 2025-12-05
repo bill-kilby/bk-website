@@ -1,12 +1,12 @@
 {
     "title": "MrBeast NDA Project",
-    "description": "ExemplarPortfolioEntryDescription",
+    "description": "This was an amazing oppurtunity to work with one of the biggest YouTubers. I completed many projects which encompassed things such as software development, code automation, AI design, and more. I wish I could go into more information here but unfortunately the NDA was extremely strict due to the high profile of the project. A great experience, I learnt a lot in a professional work environment, and I am very grateful for the experience.",
     "tags":[
         "Freelancing", "Java", "Python", "C#"
     ],
     "thumbnail": "nda_thumbnail.webp",
     "images":[
-        "nda_thumbnail.webp"
+        "nda_image.webp"
     ],
     "links":[]
 }

@@ -1,12 +1,12 @@
 {
     "title": "Advent of Code 2022",
-    "description": "ExemplarPortfolioEntryDescription",
+    "description": "My first entry into the yearly competition. While I wasn't able to complete all of the days, I made a good chunk of progress into it, and while active, placed high in my University leaderboard. Developed in Java, I learnt a lot about modularity and how to make such a large project easily readable and understandable, in both documentation and folder structure. In the future, I'd like to come back to this and finish the rest of the year.",
     "tags":[
-        "Personal", "C#"
+        "Personal", "Java"
     ],
     "thumbnail": "advent_of_code_2022_thumbnail.webp",
     "images":[
-        "exemplar_image.webp"
+        "advent_of_code_2022_image_1.webp"
     ],
     "links":[]
 }

@@ -1,12 +1,12 @@
 {
     "title": "Bug Report Generator",
-    "description": "ExemplarPortfolioEntryDescription",
+    "description": "A command line bug reporter tool which allowed for quick creation of bug reports through user interaction on the command line. Bugtesters could report multiple different types of comments, such as bugs, praises, questions, suggestions, titles, and more. This would then generate a bug report which could be sent to a developer, allowing them to work through it, checking off each item as they went. It wasn't very useful, but it was a fun project nonetheless.",
     "tags":[
         "Personal", "Python"
     ],
-    "thumbnail": "bug_report_generator.webp",
+    "thumbnail": "bug_report_generator_thumbnails.webp",
     "images":[
-        "exemplar_image.webp"
+        "bug_report_generator_image_1.webp"
     ],
     "links":[]
 }

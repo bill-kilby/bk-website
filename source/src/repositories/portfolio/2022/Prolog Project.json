@@ -1,12 +1,12 @@
 {
     "title": "Prolog Project",
-    "description": "ExemplarPortfolioEntryDescription",
+    "description": "A University project that had multiple solutions be designed and developed in Prolog. It was my first introduction to Prolog, and an interesting project. An example solution was creating a program that could solve a Soku puzzle; a derivative of the Soduku puzzle that requires each 2x2 grid to add up to a central number. I likely won't touch Prolog again, but I learnt a lot during the project.",
     "tags":[
         "University", "Prolog"
     ],
     "thumbnail": "prolog_project_thumbnail.webp",
     "images":[
-        "exemplar_image.webp"
+        "prolog_image_1.webp"
     ],
     "links":[]
 }

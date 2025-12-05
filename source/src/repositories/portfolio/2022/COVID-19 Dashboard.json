@@ -1,12 +1,12 @@
 {
     "title": "COVID-19 Dashboard",
-    "description": "ExemplarPortfolioEntryDescription",
+    "description": "My first University project included having to create a Covid-19 dashboard which updated with the UK Government's API in real time. It tracked statistics such as infections, deaths, and more, then displayed them in a user-friendly GUI. It was developed using Python and Flask, and was my first real introduction to proper web-development (that is, web-development that is more than just HTML/JS).",
     "tags":[
-        "University", "Python", "Flask"
+        "University", "Python", "Flask", "HTML"
     ],
     "thumbnail": "covid_19_dashboard_thumbnail.webp",
     "images":[
-        "exemplar_image.webp"
+        "covid_19_dashboard_image_1.webp"
     ],
     "links":[]
 }

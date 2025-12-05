@@ -1,12 +1,12 @@
 {
     "title": "Haskell Project",
-    "description": "ExemplarPortfolioEntryDescription",
+    "description": "A University project that required multiple programs to be created in Haskell. Being a purely functional programming language, at first this was quite a difficult task, but by the end I had learnt a lot about how to write efficient code. I would say out of all the projects that I undertook at University, while retrospectively this was not the hardest one, it was the one where I learnt the most.",
     "tags":[
         "University", "Haskell"
     ],
     "thumbnail": "haskell_project_thumbnail.webp",
     "images":[
-        "exemplar_image.webp"
+        "haskell_project_image_1.webp"
     ],
     "links":[]
 }

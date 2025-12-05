@@ -1,12 +1,12 @@
 {
     "title": "Database Project",
-    "description": "ExemplarPortfolioEntryDescription",
+    "description": "A project which required the planning and implementation of a large database. In my project, I chose to create a University record system, which included everything from lecturers, halls, students, courses, schedules, and more. It was important to make sure that there were no traps within the database, which took extra planning due to the amount of elements. We then had to implement these databases through Docker and use example queries through SQL.",
     "tags":[
         "University", "MySQL", "Docker"
     ],
     "thumbnail": "database_project_thumbnail.webp",
     "images":[
-        "exemplar_image.webp"
+        "database_project_image_1.webp"
     ],
     "links":[]
 }
