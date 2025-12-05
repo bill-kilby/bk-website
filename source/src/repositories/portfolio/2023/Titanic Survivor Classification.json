@@ -6,8 +6,7 @@
     ],
     "thumbnail": "titanic_survivor_classification_thumbnail.webp",
     "images":[
-        "titanic_survivor_classification_image_1.webp",
-        "titanic_survivor_classification_image_2.webp"
+        "titanic_survivor_classification_image_1.webp"
     ],
     "links":[]
 }
