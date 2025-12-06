@@ -1,0 +1,12 @@
+{
+    "title": "HPC Project",
+    "description": "For my University Module 'High Performance Computing', we had to optimise and create highly-scalable C programs. This was extra challenging due to the unmanaged memory of C, meaning that I had to be careful to not cause any collission between threads. It was a fun and interesting project - I'd argue it was the one where I learnt the most applicable knowledge at Univesity.",
+    "tags":[
+        "University", "C"
+    ],
+    "thumbnail": "hpc_project_thumbnail.webp",
+    "images":[
+        "hpc_project_image_1.webp"
+    ],
+    "links":[]
+}

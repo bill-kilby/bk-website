@@ -1,0 +1,16 @@
+{
+    "title": "bkdev Website",
+    "description": "A website I created for my game studio, 'bkdev'. It features a simple layout, allowing users to quickly access what projects they are interested in. It contains various press packets for the projects, as well as a general one for the organization itself. While made in 2024, it is constantly updated as more games are developed and released.",
+    "tags":[
+        "Freelancing", "HTML", "Tailwind"
+    ],
+    "thumbnail": "bkdev_website_thumbnail.webp",
+    "images":[
+        "bkdev_website_image_1.webp",
+        "bkdev_website_image_2.webp",
+        "bkdev_website_image_3.webp"
+    ],
+    "links":[
+        "https://bk-dev.co.uk/"
+    ]
+}

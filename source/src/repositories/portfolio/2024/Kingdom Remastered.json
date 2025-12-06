@@ -1,0 +1,16 @@
+{
+    "title": "Kingdom Remastered",
+    "description": "Inspired by a project I created when I was 14, this generator currently generates landmasses, hills, mountains, swamps, forests, and rivers. The future plans include human settlement features, such as roads, farms, cities, and more. It has seen use in multiple map making communities, and it's been really fun watching what people have made with it!",
+    "tags":[
+        "Personal", "HTML", "JavaScript"
+    ],
+    "thumbnail": "kingdom_remastered_thumbnail.webp",
+    "images":[
+        "kingdom_remastered_image_1.webp",
+        "kingdom_remastered_image_2.webp",
+        "kingdom_remastered_image_3.webp"
+    ],
+    "links":[
+        "https://github.com/bill-kilby/kingdom-remastered"
+    ]
+}

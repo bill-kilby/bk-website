@@ -1,0 +1,14 @@
+{
+    "title": "Markdown Calendar Generator",
+    "description": "A Python script I had originally created only for personal use, as I wanted to quickly generate a whole year of Markdown files for my Obsidian project. After some interest from others, I expanded it so that it takes in templates, so that it can be used for multiple different cases. My first public GitHub repository, and auto-generated documentation through Sphinx.",
+    "tags":[
+        "Personal", "Python"
+    ],
+    "thumbnail": "markdown_calendar_generator_thumbnail.webp",
+    "images":[
+        "markdown_calendar_generator_image_1.webp"
+    ],
+    "links":[
+        "https://github.com/bill-kilby/markdown-calendar-generator"
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "title": "DCP 2024",
+    "description": "I volunteered to host the Developers Christmas Party at my workplace. It set people off on a scavenger around Soho, London, and required a lot of tech to make it work; I created and hosted a website, API, and database for it. It tracked players, teams, locations, and had a live leaderboard. It also allowed the organizers (myself, who did the tech, and another who did the questions) to live add/subtract points based on various 'in the moment' challenges. It was great fun, well recieved, and a large project I enjoyed working on in my spare time.",
+    "tags":[
+        "Work", "HTML", "Tailwind", "Python", "C#"
+    ],
+    "thumbnail": "dcp_2024_thumbnail.webp",
+    "images":[
+        "dcp_2024_image_1.webp",
+        "dcp_2024_image_2.webp"
+    ],
+    "links":[]
+}

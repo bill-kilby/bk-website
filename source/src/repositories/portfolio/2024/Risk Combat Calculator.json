@@ -1,0 +1,14 @@
+{
+    "title": "Risk Combat Calculator",
+    "description": "I was gifted Lord of the Rings Risk for Christmas - after a devastating defeat on Christmas Day, I decided to write a montecarlo model to quickly figure out what the best possible move was in every situation. A small and fun project that kept me busy over the rest of the festive season. Of course, I would never use the results in a real game (... or would I?)",
+    "tags":[
+        "Personal", "Python"
+    ],
+    "thumbnail": "risk_combat_calculator_thumbnail.webp",
+    "images":[
+        "risk_combat_calculator_image_1.webp"
+    ],
+    "links":[
+        "https://github.com/bill-kilby/risk-combat-calculator"
+    ]
+}

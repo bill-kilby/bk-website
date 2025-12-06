@@ -1,0 +1,16 @@
+{
+    "title": "Mob Blasters",
+    "description": "Completed during the summer of 2024, this freelance project took around about three weeks to complete. It included implementing 20+ mob-themed weapons, each with their own special ability, animation, and projectiles. Bedrock did not have built-in support for custom weapons, so workarounds had to be achieved; which provided an interesting and complex challenge.",
+    "tags":[
+        "Freelancing", "Java", "Microsoft"
+    ],
+    "thumbnail": "mob_blasters_thumbnail.webp",
+    "images":[
+        "mob_blasters_image_1.webp",
+        "mob_blasters_image_2.webp",
+        "mob_blasters_image_3.webp"
+    ],
+    "links":[
+        "https://www.minecraft.net/en-us/marketplace/pdp/kubo-studios/mob-blasters/79bb5e6b-e171-4dff-bcf6-32611c9d4488"
+    ]
+}
