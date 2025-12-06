@@ -15,6 +15,8 @@ function MapPortfolioTagToColour(tag : PortfolioTag) : string {
         case PortfolioTag.Flask:
         case PortfolioTag.Haskell:
         case PortfolioTag.MySQL:
+        case PortfolioTag.FFmpeg:
+        case PortfolioTag.Tailwind:
         case PortfolioTag.Prolog:
         case PortfolioTag.Docker:
         case PortfolioTag.HTML:

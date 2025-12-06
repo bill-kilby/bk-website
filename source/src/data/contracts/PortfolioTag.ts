@@ -26,6 +26,8 @@ export enum PortfolioTag{
     OpenGL = "OpenGL",
     Valgrind = "Valgrind",
     Django = "Django",
+    FFmpeg = "FFmpeg",
+    Tailwind = "Tailwind",
 
     // Organizations
     Microsoft = "Microsoft"
