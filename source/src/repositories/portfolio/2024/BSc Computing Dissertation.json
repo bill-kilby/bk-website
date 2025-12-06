@@ -1,0 +1,12 @@
+{
+    "title": "BSC Computing Dissertation",
+    "description": "A culmination of over 8 months of work, my dissertation focused on predicting urban safety through machine learning. During the project, I wrote a web scraper to collect thousands of street view images from various websites (where scraping was permited), which was then correlated with crime statistics to train a model. While not perfect, the model showed promise and scored me a First on the project. It was a fun project and I am proud that I pushed myself to take on such a large and challenging dissertation project.",
+    "tags":[
+        "University", "Python", "C#", "Machine Learning"
+    ],
+    "thumbnail": "bsc_computing_dissertation_thumbnail.webp",
+    "images":[
+        "bsc_computing_dissertation_image_1.webp"
+    ],
+    "links":[]
+}

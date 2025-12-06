@@ -1,0 +1,12 @@
+{
+    "title": "Short Content Automation",
+    "description": "Created towards the start of 2024, I initially noticed a wave of automated content which was filling my algorithm. Intrigued, I started work on creating my own. While only running for a month, this was a deployed project that automatically scanned the top Twitch clips the week prior, used models to transcribe them, edited them, and then used ffmpeg to render the finished edited subtitled video. An interesting project; it is incredibly fun how accessible and machine learning is becoming.",
+    "tags":[
+        "Personal", "Python", "FFmpeg", "Machine Learning"
+    ],
+    "thumbnail": "short_content_automation_thumbnail.webp",
+    "images":[
+        "short_content_automation_image_1.webp"
+    ],
+    "links":[]
+}

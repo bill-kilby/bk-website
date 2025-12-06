@@ -1,0 +1,14 @@
+{
+    "title": "New Personal Website V1",
+    "description": "Created in 2 weeks towards the start of 2024, this was the third iteration of my personal website. Focused on being nature-themed yet professional, I used a parallax effect on most pages to create a more interesting user experience; this was coded in native JavaScript which provided a unique and fun challenge. As this was my first 'proper' site (the previous ones were quickly produced to learn Tailwind and get something live), I ensured that the SEO was effective and that Lighthouse reports passed. Contrary to my previous website, the pages are much more simplified and neat, with limited directories throughout, making an easy user experience. This was a really fun project, and one of the projects I am most proud of.",
+    "tags":[
+        "Personal", "HTML", "JavaScript", "Tailwind"
+    ],
+    "thumbnail": "new_personal_website_v1_thumbnail.webp",
+    "images":[
+        "new_personal_website_v1_image_1.webp",
+        "new_personal_website_v1_image_2.webp",
+        "new_personal_website_v1_image_3.webp"
+    ],
+    "links":[]
+}
