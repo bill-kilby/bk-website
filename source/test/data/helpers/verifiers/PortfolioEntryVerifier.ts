@@ -9,14 +9,17 @@ export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema
     private validTags = Object.values(PortfolioTag);
 
     public async verify(value: PortfolioEntrySchema): Promise<boolean> {
-        return this.verifyTags(value.tags)
+        return this.verifyTextHasNoHashtags(value.title)
+            && this.verifyTags(value.tags)
             && this.verifyLinks(value.links)
-            && await this.imageExists(value.thumbnail)
+            && this.verifyTextHasNoHashtags(value.thumbnail)
+            && await this.verifyImageExists(value.thumbnail)
             && await this.verifyImages(value.images);
     }
 
     private async verifyImages(images: string[]) : Promise<boolean> {
         return this.verifyImageCount(images)
+            && this.verifyImagesHaveNoHashtags(images)
             && await this.verifyImagesExist(images);
     }
 
@@ -26,12 +29,21 @@ export class PortfolioEntryVerifier implements DataVerifier<PortfolioEntrySchema
         return result;
     }
 
+    private verifyImagesHaveNoHashtags(images: string[]) : boolean {
+        return images.every(this.verifyTextHasNoHashtags)
+    }
+
+    private verifyTextHasNoHashtags(text : string) : boolean {
+        const regex = /#[\w]+/g;
+        return !regex.test(text);
+    }
+
     private async verifyImagesExist(images: string[]) : Promise<boolean> {
-        const results = await Promise.all(images.map(img => this.imageExists(img)));
+        const results = await Promise.all(images.map(img => this.verifyImageExists(img)));
         return results.every(exists => exists);
     }
 
-    private async imageExists(path: string) : Promise<boolean>{
+    private async verifyImageExists(path: string) : Promise<boolean>{
         const imagePath = join(this.basePath, path);
         
         try{
