@@ -1,0 +1,16 @@
+{
+    "title": "Forced to Win",
+    "description": "Made in around 3 hours for TriJam #311, you play as a small robot that is being forced to win by the narrator. You'll have to keep trying to lose until eventually, the narrator gives up and lets you go. It achieved 2nd place overall.",
+    "tags":[
+        "Personal", "C#", "Unity", "TriJam", "Aseprite"
+    ],
+    "thumbnail": "forced_to_win_thumbnail.webp",
+    "images":[
+        "forced_to_win_image_1.webp",
+        "forced_to_win_image_2.webp",
+        "forced_to_win_image_3.webp"
+    ],
+    "links":[
+        "https://bkdev.itch.io/forced-to-win"
+    ]
+}

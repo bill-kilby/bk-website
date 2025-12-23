@@ -1,0 +1,14 @@
+{
+    "title": "Thirty Second Fuse",
+    "description": "Thirty Second Fuse was a short platformer that had one main mechanic - you were a living dynamite stick, and you only had 30 seconds to complete the level. This was a fun game to develop, and was chosen mostly to improve my 2D animation ability, which I think it achieved. There were a total of 5 levels, though it was never released publicly due to other commitments.",
+    "tags":[
+        "Personal", "Unity", "C#", "Aseprite"
+    ],
+    "thumbnail": "thirty_second_fuse_thumbnail.webp",
+    "images":[
+        "thirty_second_fuse_image_1.webp",
+        "thirty_second_fuse_image_2.webp",
+        "thirty_second_fuse_image_3.webp"
+    ],
+    "links":[]
+}

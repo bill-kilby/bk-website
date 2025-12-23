@@ -1,0 +1,12 @@
+{
+    "title": "BKIPAS",
+    "description": "Within the team I worked on at Genius, we had a legacy project that was not scalable; it had a custom load balancer, and was deployed during release windows. We had to manually calculate how many instances we required, and deploy this amount. I wrote up an ADR, which included a plan, work items, diagrams and example scenarios that aimed to solve this issue. Specifics incldued rewriting the load balancer, and making minimal adjustments to the legacy project, to avoid the amount of work required. This ADR was well received and is something that is planned to be worked on further in 2026.",
+    "tags":[
+        "Work", "C#", "Kubernetes", "Terraform"
+    ],
+    "thumbnail": "bkipas_thumbnail.webp",
+    "images":[
+        "bkipas_image_1.webp"
+    ],
+    "links":[]
+}

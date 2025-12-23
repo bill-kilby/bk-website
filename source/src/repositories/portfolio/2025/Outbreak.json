@@ -1,0 +1,14 @@
+{
+    "title": "Outbreak",
+    "description": "Outbreak was a tower defence game that I made in the middle of 2025. It was set in 19th century Britain, featuring various Victorian features. Players could upgrade towers, face through various waves, and unlock new items through a meta-progression system. It was a good learning project, and taught me how to create Unity assets in a future-proof way (for example, making assets that can easily be reused for a new level).",
+    "tags":[
+        "Personal", "C#", "Unity", "Aseprite"
+    ],
+    "thumbnail": "outbreak_thumbnail.webp",
+    "images":[
+        "outbreak_image_1.webp",
+        "outbreak_image_2.webp",
+        "outbreak_image_3.webp"
+    ],
+    "links":[]
+}

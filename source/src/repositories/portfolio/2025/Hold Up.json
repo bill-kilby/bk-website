@@ -1,0 +1,16 @@
+{
+    "title": "Hold Up!",
+    "description": "Made in around 3 hours for TriJam #312, you control two characters, and must use their unique time changing abilities to solve various puzzles and levels. It's a cool idea for a game and something I want to build on in the future. It achieved 2nd place overall.",
+    "tags":[
+        "Personal", "C#", "Unity", "TriJam", "Aseprite"
+    ],
+    "thumbnail": "hold_up_thumbnail.webp",
+    "images":[
+        "hold_up_image_1.webp",
+        "hold_up_image_2.webp",
+        "hold_up_image_3.webp"
+    ],
+    "links":[
+        "https://bkdev.itch.io/hold-up"
+    ]
+}

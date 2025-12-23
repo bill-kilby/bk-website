@@ -1,0 +1,14 @@
+{
+    "title": "Procedural Dwarf TD",
+    "description": "Continuing with my projects of procedural generation, my next was to work on a procedurally generated tower defense game. This would generate a mountainous island, in which you could dig out a hold, and defend against pirates. It was never finished, but remains a well-designed project (both in gameplay and code), and is one that I wish to return to in the future; potentially adding a third dimension.",
+    "tags":[
+        "Personal", "C#", "Unity", "Aseprite"
+    ],
+    "thumbnail": "procedural_dwarf_td_thumbnail.webp",
+    "images":[
+        "procedural_dwarf_td_image_1.webp",
+        "procedural_dwarf_td_image_2.webp",
+        "procedural_dwarf_td_image_3.webp"
+    ],
+    "links":[]
+}
