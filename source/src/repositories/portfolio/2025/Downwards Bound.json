@@ -1,0 +1,16 @@
+{
+    "title": "Downwards Bound",
+    "description": "Made in around 6 hours for TriJam #333. You control a dwarf in a procedurally generated cave, and your goal is to head as deep as you can (which translates to your score). As you go lower, the world starts changing; it gets darker, tentacles appear, and more. It unfortunately did not reach a podium position due to me being unable to participate in the final part (3 more hours) as I had other commitments.",
+    "tags":[
+        "Personal", "C#", "Unity", "TriJam", "Aseprite"
+    ],
+    "thumbnail": "downwards_bound_thumbnail.webp",
+    "images":[
+        "downwards_bound_image_1.webp",
+        "downwards_bound_image_2.webp",
+        "downwards_bound_image_3.webp"
+    ],
+    "links":[
+        "https://bkdev.itch.io/downwards-bound"
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "title": "Ultimate AoC",
+    "description": "During the start of 2025, I wanted to start yet another previous year of Advent of Code. Instead of starting a new year, I decided to redo all previously completed years into a single C# solution. I wrote a unique scalable base class that allowed me to quickly add new questions and their inputs, which were tested through a test project. This further allowed me to target and test specific edge cases. One day, I hope to complete all years on this repository; but realistically, that is far down the line!",
+    "tags":[
+        "Personal", "C#", "NSubstitute", "RegEx"
+    ],
+    "thumbnail": "ultimate_aoc_thumbnail.webp",
+    "images":[
+        "ultimate_aoc_image_1.webp",
+        "ultimate_aoc_image_2.webp",
+        "ultimate_aoc_image_3.webp"
+    ],
+    "links":[
+        "https://github.com/bill-kilby/advent-of-code"
+    ]
+}

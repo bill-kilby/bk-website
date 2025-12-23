@@ -1,0 +1,12 @@
+{
+    "title": "RWF Tracker",
+    "description": "During the Dimensius Race to World First, I decided to write a small tracker that would alert users of any changes. This used the RaiderIO endpoint to gather data and did some basic cache diffing to figure out if anything of note happened. It was accessible through a basic webpage that would animate certain events (i.e. a kill, new best, etc). This was hosted on a local Raspberry Pi, and was a project for fun more than useful.",
+    "tags":[
+        "Personal", "C#", "HTML", "Tailwind"
+    ],
+    "thumbnail": "rwf_tracker_thumbnail.webp",
+    "images":[
+        "rwf_tracker_image_1.webp"
+    ],
+    "links":[]
+}
