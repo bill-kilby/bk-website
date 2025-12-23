@@ -29,6 +29,11 @@ function MapPortfolioTagToColour(tag : PortfolioTag) : string {
         case PortfolioTag.OpenGL:
         case PortfolioTag.Django:
         case PortfolioTag.RegEx:
+        case PortfolioTag.GeniusSports:
+        case PortfolioTag.Kubernetes:
+        case PortfolioTag.NSubstitute:
+        case PortfolioTag.Terraform:
+        case PortfolioTag.TriJam:
         case PortfolioTag.CSharp:
             return "#ff12ff";
         default:

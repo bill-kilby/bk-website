@@ -28,7 +28,12 @@ export enum PortfolioTag{
     Django = "Django",
     FFmpeg = "FFmpeg",
     Tailwind = "Tailwind",
+    Kubernetes = "Kubernetes",
+    NSubstitute = "NSubstitute",
+    TriJam = "TriJam",
+    Terraform = "Terraform",
 
     // Organizations
-    Microsoft = "Microsoft"
+    Microsoft = "Microsoft",
+    GeniusSports = "Genius Sports"
 }
