@@ -124,3 +124,57 @@ test("Verify_GivenInvalidLink_ReturnsFalse", async () => {
     // Assert
     expect(result).toBe(false);
 })
+
+test("Verify_GivenHashtagsInTitle_ReturnsFalse", async () => {
+    // Assemble
+    let input = new PortfolioEntrySchema(
+        "#T#e#s#t#T#i#t#l#e",
+        "TestDescription",
+        [],
+        "exemplar_image.webp",
+        ["exemplar_image.webp"],
+        ["https://www.google.com"]
+    );
+
+    // Act
+    let result = await verifier.verify(input)
+
+    // Assert
+    expect(result).toBe(false);
+});
+
+test("Verify_GivenHashtagsInThumbnail_ReturnsFalse", async () => {
+    // Assemble
+    let input = new PortfolioEntrySchema(
+        "TestTitle",
+        "TestDescription",
+        [],
+        "#e#x#e#m#p#l#a#r#_#i#m#a#g#e#.#w#e#b#p",
+        ["exemplar_image.webp"],
+        ["https://www.google.com"]
+    );
+
+    // Act
+    let result = await verifier.verify(input)
+
+    // Assert
+    expect(result).toBe(false);
+});
+
+test("Verify_GivenHashtagsInImages_ReturnsFalse", async () => {
+    // Assemble
+    let input = new PortfolioEntrySchema(
+        "TestTitle",
+        "TestDescription",
+        [],
+        "exemplar_image.webp",
+        ["#e#x#e#m#p#l#a#r#_#i#m#a#g#e#.#w#e#b#p"],
+        ["https://www.google.com"]
+    );
+
+    // Act
+    let result = await verifier.verify(input)
+
+    // Assert
+    expect(result).toBe(false);
+});
