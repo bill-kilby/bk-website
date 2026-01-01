@@ -5,8 +5,6 @@ type AnimatedLineProps = {
     lineType : AnimatedLineType;
 }
 
-// TODO: Add tests for this, ensuring that each lineType does not throw an error.
-
 function AnimatedLine({lineType} : AnimatedLineProps){
     const [animate, setAnimate] = useState(false);
 
