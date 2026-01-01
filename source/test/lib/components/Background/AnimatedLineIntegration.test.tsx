@@ -1,6 +1,7 @@
 import { render } from "@testing-library/react";
 import AnimatedLineType from "../../../../src/lib/components/Background/AnimatedLineType.js";
 import AnimatedLine from "../../../../src/lib/components/Background/AnimatedLine.js";
+import LineColour from "../../../../src/lib/components/Background/LineColour/LineColour.js";
 
 const lineTypes = Object.values(AnimatedLineType).filter(
   (v): v is AnimatedLineType => typeof v === "number"
@@ -11,7 +12,7 @@ test.each(lineTypes)(
     (lineType) => {
         // Act + Assert
         expect(() => {
-            render(<AnimatedLine lineType={lineType as AnimatedLineType} />);
+            render(<AnimatedLine lineType={lineType as AnimatedLineType} colour={LineColour.ColourOne} />);
         }).not.toThrowError();
     }
 );
