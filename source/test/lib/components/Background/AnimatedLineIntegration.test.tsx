@@ -9,6 +9,7 @@ const lineTypes = Object.values(AnimatedLineType).filter(
 test.each(lineTypes)(
     "Ensure_AnimatedLine_RendersFor_%s",
     (lineType) => {
+        // Act + Assert
         expect(() => {
             render(<AnimatedLine lineType={lineType as AnimatedLineType} />);
         }).not.toThrowError();
