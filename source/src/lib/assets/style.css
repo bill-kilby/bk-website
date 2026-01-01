@@ -1,6 +1,6 @@
 @import "tailwindcss";
-@tailwind utilities;
 
 @theme {
-    --color-oat: #ece6ce
+    --color-oat-1000: #ece6ce;
+    --color-oat-500: #c5ae8f;
 }
