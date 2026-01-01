@@ -6,13 +6,18 @@ import MapLineToColour from "./LineColour/LineColourMapper.js";
 type AnimatedLineProps = {
     lineType : AnimatedLineType;
     colour : LineColour;
+    delay : number;
 }
 
-function AnimatedLine({lineType, colour} : AnimatedLineProps){
+function AnimatedLine({lineType, colour, delay} : AnimatedLineProps){
     const [animate, setAnimate] = useState(false);
 
     useEffect(() => {
+        const timer = setTimeout(() => {
         setAnimate(true);
+        }, delay);
+
+        return () => clearTimeout(timer);
     }, []);
 
     const mappedColour = MapLineToColour(colour);
@@ -20,14 +25,14 @@ function AnimatedLine({lineType, colour} : AnimatedLineProps){
     switch (lineType){
         case AnimatedLineType.Vertical:
             return (
-                <div className={`w-full h-full duration-4000 ease-linear origin-top shadow-md shadow-black
+                <div className={`w-full h-full duration-4000 ease-linear origin-top
                                 ${animate ? "scale-y-100" : "scale-y-0"}`}
                     style={{ backgroundColor: mappedColour.Lightmode}}>
                 </div>
             );
         case AnimatedLineType.Horizontal:
             return (
-                <div className={`w-full h-full duration-4000 ease-linear origin-left shadow-md shadow-black
+                <div className={`w-full h-full duration-4000 ease-linear origin-left
                                 ${animate ? "scale-x-100" : "scale-x-0"}`}
                     style={{ backgroundColor: mappedColour.Lightmode}}>
                 </div>

@@ -12,7 +12,7 @@ test.each(lineTypes)(
     (lineType) => {
         // Act + Assert
         expect(() => {
-            render(<AnimatedLine lineType={lineType as AnimatedLineType} colour={LineColour.ColourOne} />);
+            render(<AnimatedLine lineType={lineType as AnimatedLineType} colour={LineColour.ColourOne} delay={0} />);
         }).not.toThrowError();
     }
 );
