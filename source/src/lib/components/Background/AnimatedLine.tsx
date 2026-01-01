@@ -25,14 +25,14 @@ function AnimatedLine({lineType, colour, delay} : AnimatedLineProps){
     switch (lineType){
         case AnimatedLineType.Vertical:
             return (
-                <div className={`w-full h-full duration-4000 ease-linear origin-top
+                <div className={`w-full h-full duration-4000 origin-top ease-linear
                                 ${animate ? "scale-y-100" : "scale-y-0"}`}
                     style={{ backgroundColor: mappedColour.Lightmode}}>
                 </div>
             );
         case AnimatedLineType.Horizontal:
             return (
-                <div className={`w-full h-full duration-4000 ease-linear origin-left
+                <div className={`w-full h-full duration-4000 origin-left ease-linear
                                 ${animate ? "scale-x-100" : "scale-x-0"}`}
                     style={{ backgroundColor: mappedColour.Lightmode}}>
                 </div>
