@@ -5,7 +5,7 @@ const tags = Object.values(PortfolioTag);
 
 test.each(tags)(
     "Ensure_TagHasMappedColour_%s",
-    async (tag) => {
+    (tag) => {
     // Assemble
 
     // Act
