@@ -7,6 +7,8 @@ function MapLineToColour(colour : LineColour) : MappedLineColour {
         Lightmode : ""
     }
 
+    // TODO: Use these darkmode colours when (and if) I implement a darkmode version
+
     switch (colour){
         case LineColour.ColourOne:
             mappedColour.Lightmode = "#d29433";
