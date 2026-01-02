@@ -1,6 +1,6 @@
 import type { WorkExperienceSchema } from "../../../src/data/work_experience/schemas/WorkExperienceSchema.js";
 import { getEntriesInFolder } from "../helpers/entryGatherer.js";
-import { getOrganizations } from "../helpers/testOrganizationLoad.js";
+import { getOrganizations } from "../helpers/testOrganizationLoader.js";
 import { WorkExperienceVerifier } from "../helpers/verifiers/WorkExperienceVerifier.js";
 
 const entries = await getEntriesInFolder<WorkExperienceSchema>("work_experience");
