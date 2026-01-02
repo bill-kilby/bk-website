@@ -1,6 +1,6 @@
 import type { EducationSchema } from "../../../src/data/education/schemas/EducationSchema.js";
 import { getEntriesInFolder } from "../helpers/entryGatherer.js";
-import { getOrganizations } from "../helpers/testOrganizationLoad.js";
+import { getOrganizations } from "../helpers/testOrganizationLoader.js";
 import { EducationVerifier } from "../helpers/verifiers/EducationVerifier.js";
 
 const entries = await getEntriesInFolder<EducationSchema>("education");
