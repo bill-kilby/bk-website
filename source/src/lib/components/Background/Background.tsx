@@ -1,10 +1,13 @@
 import AnimatedLine from "./AnimatedLine.js";
 import AnimatedLineType from "./AnimatedLineType.js";
+import BackgroundBlurEffect from "./BackgroundBlurEffect.js";
 import LineColour from "./LineColour/LineColour.js";
 
 function Background(){
     return (
         <div className="fixed h-full inset-0 -z-50 from-oat-500 to-oat-1000 bg-linear-to-tl flex justify-center">
+            <BackgroundBlurEffect />
+
             <div className="w-52 h-full absolute top-0 left-1/5 flex space-x-2 z-10">
                 <AnimatedLine lineType={AnimatedLineType.Vertical} colour={LineColour.ColourOne} delay={0} />
                 <AnimatedLine lineType={AnimatedLineType.Vertical} colour={LineColour.ColourTwo} delay={150} />

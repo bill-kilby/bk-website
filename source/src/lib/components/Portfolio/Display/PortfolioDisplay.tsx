@@ -7,7 +7,7 @@ function PortfolioDisplay(){
 
   return (
       <div className="w-full flex justify-center h-fit">
-        <div className="w-384 h-fit bg-red-500">
+        <div className="w-384 h-fit">
           {
               Object
                 .entries(entries!.byYear)
