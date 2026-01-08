@@ -3,10 +3,12 @@ import EntryTagDisplay from "./EntryTagDisplay.js";
 
 type EntryDisplayProps = {
     entry : PortfolioEntry;
+    year : string;
 }
 
-function EntryDisplay({ entry } : EntryDisplayProps) {
+function EntryDisplay({ entry, year } : EntryDisplayProps) {
     const thumbnailPath = `images/${entry!.thumbnail}`;
+    const bgColour = GetYearEntryColour(year);
 
     const handleClick = () => {
         const expandUrl = `?portfolioEntry=${entry.title}`;
@@ -15,19 +17,31 @@ function EntryDisplay({ entry } : EntryDisplayProps) {
 
     return (
         <button onClick={handleClick}
-                className="w-88 h-fit bg-slate-950 rounded-xl p-3 cursor-pointer relative 
-                    duration-200 transition-transform hover:scale-105 hover:rotate-1"
+                className={`w-full sm:w-76 md:w-88 h-fit pb-3
+                        rounded-2xl ${bgColour}
+                        cursor-pointer duration-200 transition-transform hover:scale-105 hover:rotate-1`}
                 id={`${entry.title}`}>
 
             <img className="w-full h-16 rounded-lg object-cover" src={thumbnailPath} />
 
-            <div className="w-full text-center text-2xl py-2 text-white font-bold">
+            <div className="w-full
+                            text-center text-2xl text-white font-bold
+                            text-shadow-md text-shadow-gray-900">
                 {entry!.title}
             </div>
 
             <EntryTagDisplay tags={entry!.tags} />
         </button>
     )
+}
+
+function GetYearEntryColour(yearStr : string) : string {
+    const year = parseInt(yearStr);
+    if (year % 2 != 0){
+        return "bg-oat-500/70"
+    } else {
+        return "bg-oat-1000/60"
+    }
 }
 
 export default EntryDisplay;

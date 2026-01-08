@@ -16,7 +16,7 @@ test("EntryDisplay_RendersRelevantData", () => {
     const expectedImagePath = `images/${entry.thumbnail}`;
 
     // Act
-    render(<EntryDisplay entry={entry} />);
+    render(<EntryDisplay entry={entry} year="TestYear" />);
 
     // Assert
     expect(screen.getByText(entry.title)).toBeInTheDocument();

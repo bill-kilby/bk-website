@@ -7,7 +7,7 @@ type EntryTagDisplayProps = {
 
 function EntryTagDisplay( { tags } : EntryTagDisplayProps ){
     return (
-        <div className="w-full flex flex-wrap justify-left gap-4 pt-1">
+        <div className="w-full flex flex-wrap justify-center gap-1.5 pt-1">
             {
                 tags.map((tag, index) => (
                     <PortfolioTagDisplay key={index} tag={tag} />

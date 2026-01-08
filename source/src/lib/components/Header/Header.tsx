@@ -3,7 +3,7 @@ import Title from "./Title.js";
 
 function Header(){
     return (
-        <div className="w-full pt-20 pb-100">
+        <div className="w-full mt-20 mb-10">
             <Title />
             <div className="w-full h-8" />
             <Introduction />

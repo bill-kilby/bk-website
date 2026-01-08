@@ -1,45 +1,46 @@
 import { PortfolioTag } from "../../../data/contracts/PortfolioTag.js";
 
+const cachedColourMapKey = "BillKilby.Dev_TagColourMap";
+let colourMap: Record<PortfolioTag, string> | undefined;
+
 function MapPortfolioTagToColour(tag : PortfolioTag) : string {
-    switch (tag){
-        // TODO: Add proper colours when styling is added.#
-        case PortfolioTag.Personal:
-        case PortfolioTag.University:
-        case PortfolioTag.Work:
-        case PortfolioTag.MagicaVoxel:
-        case PortfolioTag.Python:
-        case PortfolioTag.Unity:
-        case PortfolioTag.Java:
-        case PortfolioTag.Microsoft:
-        case PortfolioTag.Freelancing:
-        case PortfolioTag.Flask:
-        case PortfolioTag.Haskell:
-        case PortfolioTag.MySQL:
-        case PortfolioTag.FFmpeg:
-        case PortfolioTag.Tailwind:
-        case PortfolioTag.Prolog:
-        case PortfolioTag.Docker:
-        case PortfolioTag.HTML:
-        case PortfolioTag.Blockbench:
-        case PortfolioTag.Aseprite:
-        case PortfolioTag.Valgrind:
-        case PortfolioTag.C:
-        case PortfolioTag.JavaScript:
-        case PortfolioTag.MachineLearning:
-        case PortfolioTag.OpenGL:
-        case PortfolioTag.Django:
-        case PortfolioTag.RegEx:
-        case PortfolioTag.GeniusSports:
-        case PortfolioTag.Kubernetes:
-        case PortfolioTag.NSubstitute:
-        case PortfolioTag.Terraform:
-        case PortfolioTag.TriJam:
-        case PortfolioTag.CSharp:
-            return "#ff12ff";
-        default:
-            console.error(`Tag does not have corresponding colour in mapper: ${tag}`);
-            return "";
+    if (!colourMap) colourMap = LoadColourMap();
+
+    return colourMap[tag];
+}
+
+function LoadColourMap() : Record<PortfolioTag, string> {
+    const cachedColourMap = sessionStorage.getItem(cachedColourMapKey);
+    if (cachedColourMap){
+        return JSON.parse(cachedColourMap);
     }
+
+    const colourMap = CreateColourMap();
+    sessionStorage.setItem(cachedColourMapKey, JSON.stringify(colourMap));
+    return colourMap;
+}
+
+function CreateColourMap() : Record<PortfolioTag, string> {
+    const map = {} as Record<PortfolioTag, string>;
+
+    Object.values(PortfolioTag).forEach(tag => {
+        map[tag] = GetRandomColour();
+    });
+
+    return map;
+}
+
+function GetRandomColour() : string {
+    const colours : string[] = [
+        "#d29433",
+        "#d76130",
+        "#c53b30",
+        "#64391c"
+    ];
+
+    const selection = Math.floor(Math.random() * (colours.length));
+
+    return colours[selection]!;
 }
 
 export default MapPortfolioTagToColour;
