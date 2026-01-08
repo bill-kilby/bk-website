@@ -1,11 +1,23 @@
 import { PortfolioTag } from "../../../data/contracts/PortfolioTag.js";
 
+const cachedColourMapKey = "BillKilby.Dev_TagColourMap";
 let colourMap: Record<PortfolioTag, string> | undefined;
 
 function MapPortfolioTagToColour(tag : PortfolioTag) : string {
-    if (!colourMap) colourMap = CreateColourMap();
+    if (!colourMap) colourMap = LoadColourMap();
 
     return colourMap[tag];
+}
+
+function LoadColourMap() : Record<PortfolioTag, string> {
+    const cachedColourMap = sessionStorage.getItem(cachedColourMapKey);
+    if (cachedColourMap){
+        return JSON.parse(cachedColourMap);
+    }
+
+    const colourMap = CreateColourMap();
+    sessionStorage.setItem(cachedColourMapKey, JSON.stringify(colourMap));
+    return colourMap;
 }
 
 function CreateColourMap() : Record<PortfolioTag, string> {
