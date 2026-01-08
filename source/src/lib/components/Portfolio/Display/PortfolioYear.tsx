@@ -9,16 +9,18 @@ type PortfolioYearProps = {
 
 function PortfolioYear({ year, entries } : PortfolioYearProps){
     const bgColour = GetYearBackgroundColour(year);
-    if (year === "2020") year = "<2020";
+    
+    let yearText = year;
+    if (year === "2020") yearText = "<2020";
     
     return (
         <div className={`my-20 pb-8 rounded-4xl ${bgColour}`}>
-            <div className="w-full hfit pt-4 pb-8 text-6xl 
-                            font-bold text-white underline text-center
+            <div className="w-full rounded-t-4xl pb-6 pt-2
+                            font-bold underline text-white text-center text-5xl lg:text-6xl
                             text-shadow-lg text-shadow-gray-900">
-                {year}
+                {yearText}
             </div>
-            <PortfolioRow entries={entries} />
+            <PortfolioRow entries={entries} year={year} />
         </div>
     )
 }
@@ -26,9 +28,9 @@ function PortfolioYear({ year, entries } : PortfolioYearProps){
 function GetYearBackgroundColour(yearStr : string) : string {
     const year = parseInt(yearStr);
     if (year % 2 == 0){
-        return "bg-oat-500/75"
+        return "bg-oat-500/80";
     } else {
-        return "bg-oat-1000/75"
+        return "bg-oat-1000/80";
     }
 }
 
