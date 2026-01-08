@@ -11,10 +11,11 @@ function PortfolioYear({ year, entries } : PortfolioYearProps){
     const bgColour = GetYearBackgroundColour(year);
     if (year === "2020") year = "<2020";
     
-        //style={{ backgroundColor: bgColour }}>
     return (
         <div className={`my-20 pb-8 rounded-4xl ${bgColour}`}>
-            <div className="w-full hfit py-4 text-5xl font-bold text-white underline text-center">
+            <div className="w-full hfit pt-4 pb-8 text-6xl 
+                            font-bold text-white underline text-center
+                            text-shadow-lg text-shadow-gray-900">
                 {year}
             </div>
             <PortfolioRow entries={entries} />
