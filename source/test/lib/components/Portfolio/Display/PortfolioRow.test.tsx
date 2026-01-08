@@ -21,7 +21,7 @@ test("PortfolioRow_RendersAnEntry_ForEveryPortfolioEntry", () => {
     ]
 
     // Act
-    render(<PortfolioRow entries={entries} />);
+    render(<PortfolioRow entries={entries} year="TestYear" />);
 
     // Assert
     const renderedEntries = screen.getAllByText(entry.title);
