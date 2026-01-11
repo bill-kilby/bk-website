@@ -4,9 +4,8 @@ type EntryExpandTitleProps = {
 
 function EntryExpandTitle( { title } : EntryExpandTitleProps){
     return (
-        <div className="w-full h-fit py-4 
-                        text-4xl font-extrabold text-white underline
-                        bg-slate-900">
+        <div className="w-full h-fit py-2 sm:py-4 
+                        text-2xl sm:text-5xl lg:text-6xl font-extrabold text-amber-700 underline">
             {title}
         </div>
     )
