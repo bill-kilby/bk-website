@@ -11,16 +11,17 @@ function EntryDisplay({ entry, year } : EntryDisplayProps) {
     const bgColour = GetYearEntryColour(year);
 
     const handleClick = () => {
-        const expandUrl = `?portfolioEntry=${entry.title}`;
-        window.location.href = expandUrl;
+        const url = new URL(window.location.href);
+        url.searchParams.set("portfolioEntry", entry.title);
+        window.history.pushState({}, "", url);
+        window.dispatchEvent(new Event("popstate"));
     };
 
     return (
         <button onClick={handleClick}
                 className={`w-full sm:w-76 md:w-88 h-fit pb-3
                         rounded-2xl ${bgColour}
-                        cursor-pointer duration-200 transition-transform hover:scale-105 hover:rotate-1`}
-                id={`${entry.title}`}>
+                        cursor-pointer duration-200 transition-transform hover:scale-105 hover:rotate-1`}>
 
             <img className="w-full h-16 rounded-lg object-cover" src={thumbnailPath} />
 

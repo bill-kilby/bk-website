@@ -1,27 +1,47 @@
-import { useContext } from "react";
+import { useContext, useEffect, useState } from "react";
 import { PortfolioEntriesContext } from "../../../contexts/PortfolioEntriesContext.js";
 import EntryExpand from "./EntryExpand.js";
+import PortfolioExpandBackground from "./PortfolioExpandBackground.js";
+import EntryExpandExitButton from "./EntryExpandComponents/EntryExpandExitButton.js";
 
 function PortfolioExpand(){
-    const entries = useContext(PortfolioEntriesContext);
-    const url = new URL(window.location.href);
+    const [isPortfolioExpand, setIsPortfolioExpand] = useState(URLContainsPortfolioEntry);
 
-    const entryTitle = url.searchParams.get("portfolioEntry");
-    if (entryTitle === null) return;
-    const entry = entries!.byTitle[entryTitle];
-    
+    useEffect(() => {
+        const onUrlChange = () => {
+            setIsPortfolioExpand(URLContainsPortfolioEntry());
+        };
+
+        window.addEventListener("popstate", onUrlChange);
+
+        return () => window.removeEventListener("popstate", onUrlChange);
+    }, []);
+
     const handleClick = () => {
-        window.location.href = window.location.pathname;
+        const url = new URL(window.location.href);
+        url.search = "";
+        window.history.pushState({}, "", url);
+        window.dispatchEvent(new Event("popstate"));
     };
+
+
+    if (!isPortfolioExpand) return;
+    
+    const entries = useContext(PortfolioEntriesContext);
+    const entryTitle = new URL(window.location.href).searchParams.get("portfolioEntry");
+    const entry = entries!.byTitle[entryTitle!];
 
     return (
         <button onClick={handleClick}
-                className="absolute top-0 left-0 py-4 w-screen h-screen
-                    bg-slate-900/70 cursor-pointer">
-            
+                className="fixed top-0 left-0 py-4 w-full h-screen z-100">
+            <PortfolioExpandBackground />
+            <EntryExpandExitButton />
             <EntryExpand entry={entry!} />
         </button>
     )
 }
+
+const URLContainsPortfolioEntry = () =>
+  new URL(window.location.href).searchParams.has("portfolioEntry");
 
 export default PortfolioExpand;

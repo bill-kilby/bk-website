@@ -15,15 +15,16 @@ function EntryExpand({ entry } : EntryExpandProps){
     };
 
     return (
-        <div className="relative w-[90%] mx-auto max-w-400 lg:min-h-250 h-fit
-                    bg-slate-800 rounded-4xl p-4 cursor-default text-center"
+        <div className="relative w-[90%] mx-auto max-w-300 h-5/6 xs:h-9/12 z-20
+                    bg-oat-1000 rounded-4xl py-8 text-center cursor-default"
                     onClick={handleClick}>
 
             <EntryExpandImages images={entry.images} />
             <EntryExpandTitle title={entry.title} />
             <EntryExpandDescription description={entry.description} />
 
-            <div className="w-full h-fit relative lg:absolute lg:bottom-0 lg:left-0 p-4">
+            <div className="w-full h-fit hidden sm:block absolute bottom-0 left-0 p-2
+                            rounded-b-3xl bg-oat-500">
                 <EntryExpandLinks links={entry.links} />
                 <EntryExpandTags tags={entry.tags} />
             </div>
