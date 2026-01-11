@@ -4,9 +4,8 @@ type EntryExpandDescriptionProps = {
 
 function EntryExpandDescription( { description } : EntryExpandDescriptionProps){
     return (
-        <div className="w-full h-fit py-4 px-8
-                        text-lg text-slate-100
-                        bg-slate-900">
+        <div className="w-full h-fit max-h-1/2 sm:py-4 px-4 sm:px-8 xl:px-32
+                        sm:text-lg lg:text-2xl text-amber-950 sm:font-medium overflow-y-auto">
             {description}
         </div>
     )
