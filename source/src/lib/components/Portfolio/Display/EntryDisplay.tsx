@@ -19,8 +19,7 @@ function EntryDisplay({ entry, year } : EntryDisplayProps) {
         <button onClick={handleClick}
                 className={`w-full sm:w-76 md:w-88 h-fit pb-3
                         rounded-2xl ${bgColour}
-                        cursor-pointer duration-200 transition-transform hover:scale-105 hover:rotate-1`}
-                id={`${entry.title}`}>
+                        cursor-pointer duration-200 transition-transform hover:scale-105 hover:rotate-1`}>
 
             <img className="w-full h-16 rounded-lg object-cover" src={thumbnailPath} />
 
