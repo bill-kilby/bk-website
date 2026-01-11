@@ -8,18 +8,19 @@ import PortfolioExpand from './Portfolio/Expand/PortfolioExpand.js';
 
 function App() {
   return (
-    <>
-      <WorkInProgressBar/>
+  <>
+    <WorkInProgressBar/>
 
-      <Background />
+    <Background />
+    <BackToTopButton />
 
-      <BackToTopButton />
-      <Header />
+    <Header />
 
-      <PortfolioDisplay />
-      <PortfolioExpand />
-    </>
+    <PortfolioDisplay />
+    <PortfolioExpand />
+  </>
   )
 }
+
 
 export default App;
