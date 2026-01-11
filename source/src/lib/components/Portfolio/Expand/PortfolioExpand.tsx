@@ -1,17 +1,33 @@
-import { useContext } from "react";
+import { useContext, useEffect, useState } from "react";
 import { PortfolioEntriesContext } from "../../../contexts/PortfolioEntriesContext.js";
 import EntryExpand from "./EntryExpand.js";
 
 function PortfolioExpand(){
+    const [isPortfolioExpand, setIsPortfolioExpand] = useState(URLContainsPortfolioEntry);
+
+    useEffect(() => {
+        const onUrlChange = () => {
+            setIsPortfolioExpand(URLContainsPortfolioEntry());
+        };
+
+        window.addEventListener("popstate", onUrlChange);
+
+        return () => window.removeEventListener("popstate", onUrlChange);
+    }, []);
+
+    if (!isPortfolioExpand) return;
+
     const entries = useContext(PortfolioEntriesContext);
     const url = new URL(window.location.href);
 
     const entryTitle = url.searchParams.get("portfolioEntry");
-    if (entryTitle === null) return;
-    const entry = entries!.byTitle[entryTitle];
+    const entry = entries!.byTitle[entryTitle!];
     
     const handleClick = () => {
-        window.location.href = window.location.pathname;
+        const url = new URL(window.location.href);
+        url.search = "";
+        window.history.pushState({}, "", url);
+        window.dispatchEvent(new Event("popstate"));
     };
 
     return (
@@ -23,5 +39,8 @@ function PortfolioExpand(){
         </button>
     )
 }
+
+const URLContainsPortfolioEntry = () =>
+  new URL(window.location.href).searchParams.has("portfolioEntry");
 
 export default PortfolioExpand;

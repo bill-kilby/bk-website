@@ -11,8 +11,10 @@ function EntryDisplay({ entry, year } : EntryDisplayProps) {
     const bgColour = GetYearEntryColour(year);
 
     const handleClick = () => {
-        const expandUrl = `?portfolioEntry=${entry.title}`;
-        window.location.href = expandUrl;
+        const url = new URL(window.location.href);
+        url.searchParams.set("portfolioEntry", entry.title);
+        window.history.pushState({}, "", url);
+        window.dispatchEvent(new Event("popstate"));
     };
 
     return (
