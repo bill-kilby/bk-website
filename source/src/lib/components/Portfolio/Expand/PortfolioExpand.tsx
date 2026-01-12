@@ -28,7 +28,7 @@ function PortfolioExpand(){
         UpdatePageMetadata({
             title: "billkilby.dev",
             description: ".NET Developer based in London.",
-            ogTitle: "Homepage",
+            ogTitle: "billkilby.dev",
             ogDescription: ".NET Developer based in London.",
         });
     };
