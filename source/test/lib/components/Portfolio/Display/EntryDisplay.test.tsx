@@ -14,6 +14,7 @@ test("EntryDisplay_RendersRelevantData", () => {
         ["Test.com"]
     );
     const expectedImagePath = `images/${entry.thumbnail}`;
+    const expectedAltText = `${entry.title} Capsule`;
 
     // Act
     render(<EntryDisplay entry={entry} year="TestYear" />);
@@ -24,6 +25,7 @@ test("EntryDisplay_RendersRelevantData", () => {
     expect(screen.getByRole("img")).toBeInTheDocument();
     const img = screen.getByRole("img");
     expect(img).toHaveAttribute("src", expectedImagePath);
+    expect(img).toHaveAttribute("alt", expectedAltText);
 
     expect(screen.getByText(PortfolioTag.CSharp)).toBeInTheDocument();
 });
