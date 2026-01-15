@@ -23,7 +23,7 @@ function EntryDisplay({ entry, year } : EntryDisplayProps) {
                         rounded-2xl ${bgColour}
                         cursor-pointer duration-200 transition-transform hover:scale-105 hover:rotate-1`}>
 
-            <img className="w-full h-16 rounded-lg object-cover" src={thumbnailPath} />
+            <img className="w-full h-16 rounded-lg object-cover" src={thumbnailPath} alt={`${entry.title} Capsule`} />
 
             <div className="w-full
                             text-center text-2xl text-white font-bold

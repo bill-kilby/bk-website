@@ -4,9 +4,10 @@ import LineColour from "../../../Background/LineColour/LineColour.js";
 
 type EntryExpandImagesProps = {
     images: string[];
+    title: string;
 };
 
-function EntryExpandImages({ images }: EntryExpandImagesProps){
+function EntryExpandImages({ images, title }: EntryExpandImagesProps){
     return (
         <div className="relative w-full flex justify-evenly px-1 py-1 2xl:py-4 bg-oat-500">
 
@@ -20,15 +21,18 @@ function EntryExpandImages({ images }: EntryExpandImagesProps){
 
             {images[0] && (
                 <img src={`images/${images[0]}`} 
-                    className="z-15 h-48 w-94 object-cover rounded-xl" />
+                    className="z-15 h-48 w-94 object-cover rounded-xl"
+                    alt={`${title} Expanded Image 1`} />
             )}
             {images[1] && (
                 <img src={`images/${images[1]}`} 
-                    className="z-15 h-48 hidden lg:block w-94 object-cover rounded-xl 2xl:mt-4" />
+                    className="z-15 h-48 hidden lg:block w-94 object-cover rounded-xl 2xl:mt-4"
+                    alt={`${title} Expanded Image 2`} />
             )}
             {images[2] && (
                 <img src={`images/${images[2]}`} 
-                    className="z-15 h-48 hidden 2xl:block w-94 object-cover rounded-xl 2xl:mt-8" />
+                    className="z-15 h-48 hidden 2xl:block w-94 object-cover rounded-xl 2xl:mt-8"
+                    alt={`${title} Expanded Image 3`} />
             )}
         </div>
     )

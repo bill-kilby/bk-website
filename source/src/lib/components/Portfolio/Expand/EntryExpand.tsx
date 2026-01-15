@@ -19,7 +19,7 @@ function EntryExpand({ entry } : EntryExpandProps){
                     bg-oat-1000 rounded-4xl py-8 text-center cursor-default"
                     onClick={handleClick}>
 
-            <EntryExpandImages images={entry.images} />
+            <EntryExpandImages images={entry.images} title={entry.title} />
             <EntryExpandTitle title={entry.title} />
             <EntryExpandDescription description={entry.description} />
 
