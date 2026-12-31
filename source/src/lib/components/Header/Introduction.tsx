@@ -5,7 +5,7 @@ function Introduction(){
                         px-4 sm:px-8 lg:px-12">
             <div className="py-1 text-amber-800
                             text-xl sm:text-3xl">
-                Currently based in London (UK), I am a 23-year old developer with 4+ years of industry experience.
+                Currently based in London (UK), I am a 24-year old developer with 4+ years of industry experience.
             </div>
             <div className="pt-2 pb-1 text-amber-700
                             text-sm sm:text-lg lg:text-xl">
