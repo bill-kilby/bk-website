@@ -1,0 +1,15 @@
+{
+    "title": "Questlog",
+    "description": "Questlog was a task based RPG time manager. It featured three heroes that you would unlock and level up - there was no gameplay, and it was designed as a fancy way to do the pomodoro technique. The heroes would interact with the time configuration that you set up - if you took a 15 minute break, the next room would be a rest room, where they would also take a 15 minute break. I am very proud of this project and I hope to one day release it publicly - it has not yet been released publicly as it was a good lesson in scope explosion!",
+    "tags":[
+        "Personal", "C#", "Unity", "Aseprite"
+    ],
+    "thumbnail": "questlog_thumbnail.webp",
+    "images":[
+        "questlog_image_1.webp",
+        "questlog_image_2.webp",
+        "questlog_image_3.webp"
+    ],
+    "links":[
+    ]
+}

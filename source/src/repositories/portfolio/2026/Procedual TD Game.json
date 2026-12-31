@@ -1,0 +1,14 @@
+{
+    "title": "Procedual TD Game",
+    "description": "This was a proof of concept for a tower defence game set on a procedually generated island. You'd be attacked by enemies from the shore as they'd make their way to to other side of the island. You were able to place towers and defences to reinforce the naturally generated chokepoints. This was a fun yet unfinished game I'd like to return to in the future.",
+    "tags":[
+        "Personal", "Unity", "Blockbench", "C#"
+    ],
+    "thumbnail": "procedual_td_game_thumbnail.webp",
+    "images":[
+        "procedual_td_game_image_1.webp",
+        "procedual_td_game_image_2.webp"
+    ],
+    "links":[
+    ]
+}
