@@ -1,0 +1,16 @@
+{
+    "title": "New Personal Website V2",
+    "description": "The (currently) final version of my personal website. Previous iterations had hardcoded entries within the HTML, so I decided to go for a fully data-driven UI instead. They're now stored in JSON and the website is generated a runtime, allowing for future restyles to come easier and with less headache. There is also an extensive testing suite which ensures that every entry is valid and correct (for example, all images are present, of the correct resolution and encoding). While I plan to redesign the visuals in the future, I am proud of this 'backend' infrastructure and I believe it will be here to stay.",
+    "tags":[
+        "Personal", "TypeScript", "Tailwind"
+    ],
+    "thumbnail": "new_personal_website_v2_thumbnail.webp",
+    "images":[
+        "new_personal_website_v2_image_1.webp",
+        "new_personal_website_v2_image_2.webp",
+        "new_personal_website_v2_image_3.webp"
+    ],
+    "links":[
+        "https://billkilby.dev/"
+    ]
+}

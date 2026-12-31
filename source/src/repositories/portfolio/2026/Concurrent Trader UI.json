@@ -1,0 +1,14 @@
+{
+    "title": "Concurrent Trader UI",
+    "description": "An update to a legacy trading UI that allows multiple traders to trade in real time on live inplay events, reacting to match events and price changes. Features multiple safety measures and quality of life improvements for traders. This is currently under NDA, which means unfortunately I cannot go into more details. Images above are of a GeniusSports blog below which discusses a similiar domain.",
+    "tags":[
+        "Work", "C#", "Genius Sports", "JavaScript"
+    ],
+    "thumbnail": "concurrent_trader_ui_thumbnail.webp",
+    "images":[
+        "concurrent_trader_ui_image_1.webp"
+    ],
+    "links":[
+        "https://www.geniussports.com/content-hub/traders-view-in-play-football/"
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "title": "Charity Puzzle Game",
+    "description": "A puzzle game made in support of a charity drive for Mind, a UK based mental health Charity. It featured placable robots that would do certain tasks, and the player would have to use a combination of these robots to solve the level's puzzle. It was not released publicly but instead raised money through streaming and community support.",
+    "tags":[
+        "Personal", "C#", "Unity", "Aseprite"
+    ],
+    "thumbnail": "charity_puzzle_game_thumbnail.webp",
+    "images":[
+        "charity_puzzle_game_image_1.webp",
+        "charity_puzzle_game_image_2.webp",
+        "charity_puzzle_game_image_3.webp"
+    ],
+    "links":[
+        "https://www.mind.org.uk/"
+    ]
+}

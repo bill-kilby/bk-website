@@ -1,0 +1,16 @@
+{
+    "title": "Corvax's Christmas Crusade",
+    "description": "Over the start of December, I created a game alongside a dutch composer for a charity gamejam supporting JingleJam. In the game, you're able to place familiar faces as clones which will attack Corvax's minions. Geert worked on the music, audio, and play testing, while I handled the programming, art, and level design. We managed to land 1st place within the competition. It was an real labour of love, with us putting in about ~120 hours over the week to get it done.",
+    "tags":[
+        "Personal", "C#", "Unity", "Aseprite"
+    ],
+    "thumbnail": "corvaxs_christmas_crusade_thumbnail.webp",
+    "images":[
+        "corvaxs_christmas_crusade_image_1.webp",
+        "corvaxs_christmas_crusade_image_2.webp",
+        "corvaxs_christmas_crusade_image_3.webp"
+    ],
+    "links":[
+        "https://bkdev.itch.io/yoglabs-corvaxs-christmas-crusade", "https://www.jinglejam.co.uk/"
+    ]
+}

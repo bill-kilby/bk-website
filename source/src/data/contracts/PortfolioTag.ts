@@ -32,6 +32,7 @@ export enum PortfolioTag{
     NSubstitute = "NSubstitute",
     TriJam = "TriJam",
     Terraform = "Terraform",
+    TypeScript = "TypeScript",
 
     // Organizations
     Microsoft = "Microsoft",

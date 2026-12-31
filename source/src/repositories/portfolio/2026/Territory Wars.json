@@ -1,0 +1,14 @@
+{
+    "title": "Territory Wars",
+    "description": "Territory wars was a web-based content generator that pitched different pathfinding techniques against eachother on a 2D grid to see who would win the most territory. It saw a small userbase, and I eventually took it down when cleaning up my personal website.",
+    "tags":[
+        "Personal", "JavaScript", "Tailwind", "HTML"
+    ],
+    "thumbnail": "territory_wars_thumbnail.webp",
+    "images":[
+        "territory_wars_image_1.webp",
+        "territory_wars_image_2.webp"
+    ],
+    "links":[
+    ]
+}
